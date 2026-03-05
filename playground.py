@@ -495,7 +495,7 @@ def animation_helper():
                 (frames, maze) = timed(Maze.generate_animation)(
                     *dimensions,
                     maze_runner=(lambda maze, record_frame:
-                        ALGORITHMS[builder_name](maze, record_frame=record_frame)
+                        ALGORITHMS[builder_name](maze, record_frame=record_frame,start_coord=(0,0))
                     ),
                     image_generator=image_generators[image_generator_name],
                     frame_only=only,
