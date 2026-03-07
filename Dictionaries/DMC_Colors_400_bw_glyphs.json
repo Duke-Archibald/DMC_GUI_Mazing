@@ -1,0 +1,6848 @@
+{
+  "01": {
+    "Hex": "#E3E3E6",
+    "Name": "White Tin",
+    "RGB": [
+      227,
+      227,
+      230
+    ],
+    "Symbol": "┸",
+    "Symbol_letter": "79",
+    "Symbol_hex_code": "0x2538",
+    "bobbin_color": "black",
+    "luminance": 0.89105
+  },
+  "02": {
+    "Hex": "#D7D7D8",
+    "Name": "Tin",
+    "RGB": [
+      215,
+      215,
+      216
+    ],
+    "Symbol": "◴",
+    "Symbol_letter": "ov",
+    "Symbol_hex_code": "0x25F4",
+    "bobbin_color": "black",
+    "luminance": 0.84342
+  },
+  "03": {
+    "Hex": "#B8B8BB",
+    "Name": "Tin Medium",
+    "RGB": [
+      184,
+      184,
+      187
+    ],
+    "Symbol": "⌳",
+    "Symbol_letter": "6b",
+    "Symbol_hex_code": "0x2333",
+    "bobbin_color": "black",
+    "luminance": 0.72242
+  },
+  "04": {
+    "Hex": "#AEAEB1",
+    "Name": "Tin Dark",
+    "RGB": [
+      174,
+      174,
+      177
+    ],
+    "Symbol": "⦰",
+    "Symbol_letter": "ok",
+    "Symbol_hex_code": "0x29B0",
+    "bobbin_color": "black",
+    "luminance": 0.6832
+  },
+  "05": {
+    "Hex": "#E3CCBE",
+    "Name": "Driftwood Light",
+    "RGB": [
+      227,
+      204,
+      190
+    ],
+    "Symbol": "◘",
+    "Symbol_letter": "af",
+    "Symbol_hex_code": "0x25D8",
+    "bobbin_color": "black",
+    "luminance": 0.81521
+  },
+  "06": {
+    "Hex": "#DCC6B8",
+    "Name": "Driftwood Medium Light",
+    "RGB": [
+      220,
+      198,
+      184
+    ],
+    "Symbol": "⇃",
+    "Symbol_letter": "7b",
+    "Symbol_hex_code": "0x21C3",
+    "bobbin_color": "black",
+    "luminance": 0.79085
+  },
+  "07": {
+    "Hex": "#8F7B6E",
+    "Name": "Driftwood",
+    "RGB": [
+      143,
+      123,
+      110
+    ],
+    "Symbol": "╀",
+    "Symbol_letter": "sg",
+    "Symbol_hex_code": "0x2540",
+    "bobbin_color": "white",
+    "luminance": 0.49535
+  },
+  "08": {
+    "Hex": "#6A5046",
+    "Name": "Driftwood Dark",
+    "RGB": [
+      106,
+      80,
+      70
+    ],
+    "Symbol": "⎓",
+    "Symbol_letter": "wb",
+    "Symbol_hex_code": "0x2393",
+    "bobbin_color": "white",
+    "luminance": 0.33257
+  },
+  "09": {
+    "Hex": "#552014",
+    "Name": "Cocoa Very Dark",
+    "RGB": [
+      85,
+      32,
+      14
+    ],
+    "Symbol": "⍽",
+    "Symbol_letter": "ro",
+    "Symbol_hex_code": "0x237D",
+    "bobbin_color": "white",
+    "luminance": 0.16458
+  },
+  "10": {
+    "Hex": "#EDFED9",
+    "Name": "Tender Green Very Light",
+    "RGB": [
+      237,
+      254,
+      217
+    ],
+    "Symbol": "⎈",
+    "Symbol_letter": "qu",
+    "Symbol_hex_code": "0x2388",
+    "bobbin_color": "black",
+    "luminance": 0.97143
+  },
+  "11": {
+    "Hex": "#E2EDB5",
+    "Name": "Tender Green Light",
+    "RGB": [
+      226,
+      237,
+      181
+    ],
+    "Symbol": "↛",
+    "Symbol_letter": "7x",
+    "Symbol_hex_code": "0x219B",
+    "bobbin_color": "black",
+    "luminance": 0.90439
+  },
+  "12": {
+    "Hex": "#CDD99A",
+    "Name": "Tender Green",
+    "RGB": [
+      205,
+      217,
+      154
+    ],
+    "Symbol": "⌔",
+    "Symbol_letter": "pl",
+    "Symbol_hex_code": "0x2314",
+    "bobbin_color": "black",
+    "luminance": 0.82314
+  },
+  "13": {
+    "Hex": "#BFF6E0",
+    "Name": "Nile Green Medium Light",
+    "RGB": [
+      191,
+      246,
+      224
+    ],
+    "Symbol": "⎟",
+    "Symbol_letter": "9b",
+    "Symbol_hex_code": "0x239F",
+    "bobbin_color": "black",
+    "luminance": 0.91262
+  },
+  "14": {
+    "Hex": "#D0FBB2",
+    "Name": "Apple Green Pale",
+    "RGB": [
+      208,
+      251,
+      178
+    ],
+    "Symbol": "⌁",
+    "Symbol_letter": "2x",
+    "Symbol_hex_code": "0x2301",
+    "bobbin_color": "black",
+    "luminance": 0.92779
+  },
+  "15": {
+    "Hex": "#D1EDA4",
+    "Name": "Apple Green",
+    "RGB": [
+      209,
+      237,
+      164
+    ],
+    "Symbol": "⎕",
+    "Symbol_letter": "tv",
+    "Symbol_hex_code": "0x2395",
+    "bobbin_color": "black",
+    "luminance": 0.8854
+  },
+  "150": {
+    "Hex": "#AB0249",
+    "Name": "Dusty Rose Ultra Very Dark",
+    "RGB": [
+      171,
+      2,
+      73
+    ],
+    "Symbol": "⇖",
+    "Symbol_letter": "zz",
+    "Symbol_hex_code": "0x21D6",
+    "bobbin_color": "white",
+    "luminance": 0.16885
+  },
+  "151": {
+    "Hex": "#F0CED4",
+    "Name": "Dusty Rose Very Light",
+    "RGB": [
+      240,
+      206,
+      212
+    ],
+    "Symbol": "⌷",
+    "Symbol_letter": "1z",
+    "Symbol_hex_code": "0x2337",
+    "bobbin_color": "black",
+    "luminance": 0.83789
+  },
+  "152": {
+    "Hex": "#E2A099",
+    "Name": "Shell Pink Medium Light",
+    "RGB": [
+      226,
+      160,
+      153
+    ],
+    "Symbol": "⌉",
+    "Symbol_letter": "uz",
+    "Symbol_hex_code": "0x2309",
+    "bobbin_color": "black",
+    "luminance": 0.68049
+  },
+  "153": {
+    "Hex": "#E6CCD9",
+    "Name": "Violet Very Light",
+    "RGB": [
+      230,
+      204,
+      217
+    ],
+    "Symbol": "▥",
+    "Symbol_letter": "uk",
+    "Symbol_hex_code": "0x25A5",
+    "bobbin_color": "black",
+    "luminance": 0.82536
+  },
+  "154": {
+    "Hex": "#572433",
+    "Name": "Grape Very Dark",
+    "RGB": [
+      87,
+      36,
+      51
+    ],
+    "Symbol": "╢",
+    "Symbol_letter": "kc",
+    "Symbol_hex_code": "0x2562",
+    "bobbin_color": "white",
+    "luminance": 0.18794
+  },
+  "155": {
+    "Hex": "#9891B6",
+    "Name": "Blue Violet Medium Dark",
+    "RGB": [
+      152,
+      145,
+      182
+    ],
+    "Symbol": "↟",
+    "Symbol_letter": "pg",
+    "Symbol_hex_code": "0x219F",
+    "bobbin_color": "black",
+    "luminance": 0.58494
+  },
+  "156": {
+    "Hex": "#A3AED1",
+    "Name": "Blue Violet Medium Light",
+    "RGB": [
+      163,
+      174,
+      209
+    ],
+    "Symbol": "◟",
+    "Symbol_letter": "pf",
+    "Symbol_hex_code": "0x25DF",
+    "bobbin_color": "black",
+    "luminance": 0.68309
+  },
+  "157": {
+    "Hex": "#BBC3D9",
+    "Name": "Cornflower Blue Very Light",
+    "RGB": [
+      187,
+      195,
+      217
+    ],
+    "Symbol": "◖",
+    "Symbol_letter": "fz",
+    "Symbol_hex_code": "0x25D6",
+    "bobbin_color": "black",
+    "luminance": 0.76427
+  },
+  "158": {
+    "Hex": "#4C526E",
+    "Name": "Cornflower Blue Very Dark",
+    "RGB": [
+      76,
+      82,
+      110
+    ],
+    "Symbol": "⌀",
+    "Symbol_letter": "tj",
+    "Symbol_hex_code": "0x2300",
+    "bobbin_color": "white",
+    "luminance": 0.32449
+  },
+  "159": {
+    "Hex": "#C7CAD7",
+    "Name": "Blue Gray Light",
+    "RGB": [
+      199,
+      202,
+      215
+    ],
+    "Symbol": "⌆",
+    "Symbol_letter": "tl",
+    "Symbol_hex_code": "0x2306",
+    "bobbin_color": "black",
+    "luminance": 0.79334
+  },
+  "16": {
+    "Hex": "#C9C258",
+    "Name": "Chartreuse Light",
+    "RGB": [
+      201,
+      194,
+      88
+    ],
+    "Symbol": "╵",
+    "Symbol_letter": "4x",
+    "Symbol_hex_code": "0x2575",
+    "bobbin_color": "black",
+    "luminance": 0.73661
+  },
+  "160": {
+    "Hex": "#999FB7",
+    "Name": "Blue Gray Medium",
+    "RGB": [
+      153,
+      159,
+      183
+    ],
+    "Symbol": "⎘",
+    "Symbol_letter": "5z",
+    "Symbol_hex_code": "0x2398",
+    "bobbin_color": "black",
+    "luminance": 0.62532
+  },
+  "161": {
+    "Hex": "#7880A4",
+    "Name": "Blue Gray",
+    "RGB": [
+      120,
+      128,
+      164
+    ],
+    "Symbol": "╫",
+    "Symbol_letter": "og",
+    "Symbol_hex_code": "0x256B",
+    "bobbin_color": "black",
+    "luminance": 0.50548
+  },
+  "162": {
+    "Hex": "#DBECF5",
+    "Name": "Blue Ultra Very Light",
+    "RGB": [
+      219,
+      236,
+      245
+    ],
+    "Symbol": "⇞",
+    "Symbol_letter": "2p",
+    "Symbol_hex_code": "0x21DE",
+    "bobbin_color": "black",
+    "luminance": 0.91387
+  },
+  "163": {
+    "Hex": "#4D8361",
+    "Name": "Celadon Green Medium",
+    "RGB": [
+      77,
+      131,
+      97
+    ],
+    "Symbol": "↝",
+    "Symbol_letter": "3m",
+    "Symbol_hex_code": "0x219D",
+    "bobbin_color": "white",
+    "luminance": 0.45908
+  },
+  "164": {
+    "Hex": "#C8D8B8",
+    "Name": "Forest Green Light",
+    "RGB": [
+      200,
+      216,
+      184
+    ],
+    "Symbol": "╒",
+    "Symbol_letter": "yy",
+    "Symbol_hex_code": "0x2552",
+    "bobbin_color": "black",
+    "luminance": 0.82466
+  },
+  "165": {
+    "Hex": "#EFF4A4",
+    "Name": "Moss Green Very Light",
+    "RGB": [
+      239,
+      244,
+      164
+    ],
+    "Symbol": "⍤",
+    "Symbol_letter": "zc",
+    "Symbol_hex_code": "0x2364",
+    "bobbin_color": "black",
+    "luminance": 0.93004
+  },
+  "166": {
+    "Hex": "#C0C840",
+    "Name": "Moss Green Medium Light",
+    "RGB": [
+      192,
+      200,
+      64
+    ],
+    "Symbol": "■",
+    "Symbol_letter": "3z",
+    "Symbol_hex_code": "0x25A0",
+    "bobbin_color": "black",
+    "luminance": 0.73914
+  },
+  "167": {
+    "Hex": "#A77C49",
+    "Name": "Yellow Beige Very Dark",
+    "RGB": [
+      167,
+      124,
+      73
+    ],
+    "Symbol": "⇴",
+    "Symbol_letter": "tf",
+    "Symbol_hex_code": "0x21F4",
+    "bobbin_color": "black",
+    "luminance": 0.50768
+  },
+  "168": {
+    "Hex": "#D1D1D1",
+    "Name": "Pewter Very Light",
+    "RGB": [
+      209,
+      209,
+      209
+    ],
+    "Symbol": "⇑",
+    "Symbol_letter": "6y",
+    "Symbol_hex_code": "0x21D1",
+    "bobbin_color": "black",
+    "luminance": 0.81961
+  },
+  "169": {
+    "Hex": "#848484",
+    "Name": "Pewter Light",
+    "RGB": [
+      132,
+      132,
+      132
+    ],
+    "Symbol": "⍀",
+    "Symbol_letter": "uo",
+    "Symbol_hex_code": "0x2340",
+    "bobbin_color": "black",
+    "luminance": 0.51765
+  },
+  "17": {
+    "Hex": "#E5E272",
+    "Name": "Yellow Plum Light",
+    "RGB": [
+      229,
+      226,
+      114
+    ],
+    "Symbol": "╯",
+    "Symbol_letter": "ru",
+    "Symbol_hex_code": "0x256F",
+    "bobbin_color": "black",
+    "luminance": 0.85706
+  },
+  "18": {
+    "Hex": "#D9D56D",
+    "Name": "Yellow Plum",
+    "RGB": [
+      217,
+      213,
+      109
+    ],
+    "Symbol": "┕",
+    "Symbol_letter": "lb",
+    "Symbol_hex_code": "0x2515",
+    "bobbin_color": "black",
+    "luminance": 0.80918
+  },
+  "19": {
+    "Hex": "#F7C95F",
+    "Name": "Autumn Gold medium Light",
+    "RGB": [
+      247,
+      201,
+      95
+    ],
+    "Symbol": "⌭",
+    "Symbol_letter": "ac",
+    "Symbol_hex_code": "0x232D",
+    "bobbin_color": "black",
+    "luminance": 0.79657
+  },
+  "20": {
+    "Hex": "#F7AF93",
+    "Name": "Shrimp",
+    "RGB": [
+      247,
+      175,
+      147
+    ],
+    "Symbol": "╧",
+    "Symbol_letter": "aa",
+    "Symbol_hex_code": "0x2567",
+    "bobbin_color": "black",
+    "luminance": 0.73837
+  },
+  "208": {
+    "Hex": "#835B8B",
+    "Name": "Lavender Very Dark",
+    "RGB": [
+      131,
+      91,
+      139
+    ],
+    "Symbol": "◔",
+    "Symbol_letter": "37",
+    "Symbol_hex_code": "0x25D4",
+    "bobbin_color": "white",
+    "luminance": 0.4038
+  },
+  "209": {
+    "Hex": "#A37BA7",
+    "Name": "Lavender Dark",
+    "RGB": [
+      163,
+      123,
+      167
+    ],
+    "Symbol": "⇍",
+    "Symbol_letter": "5p",
+    "Symbol_hex_code": "0x21CD",
+    "bobbin_color": "black",
+    "luminance": 0.52816
+  },
+  "21": {
+    "Hex": "#D79982",
+    "Name": "Alizarin Light",
+    "RGB": [
+      215,
+      153,
+      130
+    ],
+    "Symbol": "⇗",
+    "Symbol_letter": "qo",
+    "Symbol_hex_code": "0x21D7",
+    "bobbin_color": "black",
+    "luminance": 0.64518
+  },
+  "210": {
+    "Hex": "#D29FC3",
+    "Name": "Lavender Medium",
+    "RGB": [
+      195,
+      159,
+      195
+    ],
+    "Symbol": "╴",
+    "Symbol_letter": "35",
+    "Symbol_hex_code": "0x2574",
+    "bobbin_color": "black",
+    "luminance": 0.66374
+  },
+  "211": {
+    "Hex": "#E3CBE3",
+    "Name": "Lavender Light",
+    "RGB": [
+      227,
+      203,
+      227
+    ],
+    "Symbol": "↑",
+    "Symbol_letter": "8w",
+    "Symbol_hex_code": "0x2191",
+    "bobbin_color": "black",
+    "luminance": 0.82288
+  },
+  "22": {
+    "Hex": "#BC604E",
+    "Name": "Alizarin",
+    "RGB": [
+      188,
+      96,
+      78
+    ],
+    "Symbol": "◄",
+    "Symbol_letter": "al",
+    "Symbol_hex_code": "0x25C4",
+    "bobbin_color": "white",
+    "luminance": 0.44808
+  },
+  "221": {
+    "Hex": "#883E43",
+    "Name": "Shell Pink Very Dark",
+    "RGB": [
+      136,
+      62,
+      67
+    ],
+    "Symbol": "⍔",
+    "Symbol_letter": "4n",
+    "Symbol_hex_code": "0x2354",
+    "bobbin_color": "white",
+    "luminance": 0.30625
+  },
+  "223": {
+    "Hex": "#CC847C",
+    "Name": "Shell Pink Light",
+    "RGB": [
+      204,
+      132,
+      124
+    ],
+    "Symbol": "◎",
+    "Symbol_letter": "vm",
+    "Symbol_hex_code": "0x25CE",
+    "bobbin_color": "black",
+    "luminance": 0.57541
+  },
+  "224": {
+    "Hex": "#EBB7AF",
+    "Name": "Shell Pink Very Light",
+    "RGB": [
+      235,
+      183,
+      175
+    ],
+    "Symbol": "⇌",
+    "Symbol_letter": "1l",
+    "Symbol_hex_code": "0x21CC",
+    "bobbin_color": "black",
+    "luminance": 0.75874
+  },
+  "225": {
+    "Hex": "#FFDFD7",
+    "Name": "Shell Pink Ultra Very Light",
+    "RGB": [
+      255,
+      223,
+      213
+    ],
+    "Symbol": "⌜",
+    "Symbol_letter": "gv",
+    "Symbol_hex_code": "0x231C",
+    "bobbin_color": "black",
+    "luminance": 0.89836
+  },
+  "23": {
+    "Hex": "#EDE2ED",
+    "Name": "Apple Blossom",
+    "RGB": [
+      237,
+      226,
+      237
+    ],
+    "Symbol": "⌒",
+    "Symbol_letter": "39",
+    "Symbol_hex_code": "0x2312",
+    "bobbin_color": "black",
+    "luminance": 0.89856
+  },
+  "24": {
+    "Hex": "#E0D7EE",
+    "Name": "White Lavender",
+    "RGB": [
+      224,
+      215,
+      238
+    ],
+    "Symbol": "┮",
+    "Symbol_letter": "55",
+    "Symbol_hex_code": "0x252E",
+    "bobbin_color": "black",
+    "luminance": 0.85715
+  },
+  "25": {
+    "Hex": "#DAD2E9",
+    "Name": "Lavender Ultra Light",
+    "RGB": [
+      218,
+      210,
+      233
+    ],
+    "Symbol": "⇽",
+    "Symbol_letter": "3r",
+    "Symbol_hex_code": "0x21FD",
+    "bobbin_color": "black",
+    "luminance": 0.83671
+  },
+  "26": {
+    "Hex": "#D7CAE6",
+    "Name": "Lavender Pale",
+    "RGB": [
+      215,
+      202,
+      230
+    ],
+    "Symbol": "⍃",
+    "Symbol_letter": "ys",
+    "Symbol_hex_code": "0x2343",
+    "bobbin_color": "black",
+    "luminance": 0.81092
+  },
+  "27": {
+    "Hex": "#F0EEF9",
+    "Name": "White Violet",
+    "RGB": [
+      240,
+      238,
+      249
+    ],
+    "Symbol": "⎣",
+    "Symbol_letter": "57",
+    "Symbol_hex_code": "0x23A3",
+    "bobbin_color": "black",
+    "luminance": 0.93812
+  },
+  "28": {
+    "Hex": "#9086A9",
+    "Name": "Eggplant Medium Light",
+    "RGB": [
+      144,
+      134,
+      169
+    ],
+    "Symbol": "⍬",
+    "Symbol_letter": "2h",
+    "Symbol_hex_code": "0x236C",
+    "bobbin_color": "black",
+    "luminance": 0.54374
+  },
+  "29": {
+    "Hex": "#674076",
+    "Name": "Eggplant",
+    "RGB": [
+      103,
+      64,
+      118
+    ],
+    "Symbol": "⇀",
+    "Symbol_letter": "45",
+    "Symbol_hex_code": "0x21C0",
+    "bobbin_color": "white",
+    "luminance": 0.29879
+  },
+  "30": {
+    "Hex": "#7D77A5",
+    "Name": "Blueberry Medium Light",
+    "RGB": [
+      125,
+      119,
+      165
+    ],
+    "Symbol": "⍟",
+    "Symbol_letter": "rj",
+    "Symbol_hex_code": "0x235F",
+    "bobbin_color": "white",
+    "luminance": 0.48469
+  },
+  "300": {
+    "Hex": "#6F2F00",
+    "Name": "Mahogany Very Dark",
+    "RGB": [
+      111,
+      47,
+      0
+    ],
+    "Symbol": "⌾",
+    "Symbol_letter": "wc",
+    "Symbol_hex_code": "0x233E",
+    "bobbin_color": "white",
+    "luminance": 0.22436
+  },
+  "301": {
+    "Hex": "#B35F2B",
+    "Name": "Mahogany Medium",
+    "RGB": [
+      179,
+      95,
+      43
+    ],
+    "Symbol": "┗",
+    "Symbol_letter": "qi",
+    "Symbol_hex_code": "0x2517",
+    "bobbin_color": "white",
+    "luminance": 0.42786
+  },
+  "3011": {
+    "Hex": "#898A58",
+    "Name": "Khaki Green Dark",
+    "RGB": [
+      137,
+      138,
+      88
+    ],
+    "Symbol": "⌊",
+    "Symbol_letter": "2k",
+    "Symbol_hex_code": "0x230A",
+    "bobbin_color": "black",
+    "luminance": 0.52619
+  },
+  "3012": {
+    "Hex": "#A6A75D",
+    "Name": "Khaki Green Medium",
+    "RGB": [
+      166,
+      167,
+      93
+    ],
+    "Symbol": "◝",
+    "Symbol_letter": "9u",
+    "Symbol_hex_code": "0x25DD",
+    "bobbin_color": "black",
+    "luminance": 0.63312
+  },
+  "3013": {
+    "Hex": "#B9B982",
+    "Name": "Khaki Green Light",
+    "RGB": [
+      185,
+      185,
+      130
+    ],
+    "Symbol": "⇤",
+    "Symbol_letter": "qe",
+    "Symbol_hex_code": "0x21E4",
+    "bobbin_color": "black",
+    "luminance": 0.70992
+  },
+  "3021": {
+    "Hex": "#4F4B41",
+    "Name": "Brown Gray Very Dark",
+    "RGB": [
+      79,
+      75,
+      65
+    ],
+    "Symbol": "┎",
+    "Symbol_letter": "ig",
+    "Symbol_hex_code": "0x250E",
+    "bobbin_color": "white",
+    "luminance": 0.29462
+  },
+  "3022": {
+    "Hex": "#8E9078",
+    "Name": "Brown Gray Medium",
+    "RGB": [
+      142,
+      144,
+      120
+    ],
+    "Symbol": "⌃",
+    "Symbol_letter": "1s",
+    "Symbol_hex_code": "0x2303",
+    "bobbin_color": "black",
+    "luminance": 0.55624
+  },
+  "3023": {
+    "Hex": "#B1AA97",
+    "Name": "Brown Gray Light",
+    "RGB": [
+      177,
+      170,
+      151
+    ],
+    "Symbol": "▤",
+    "Symbol_letter": "0v",
+    "Symbol_hex_code": "0x25A4",
+    "bobbin_color": "black",
+    "luminance": 0.66712
+  },
+  "3024": {
+    "Hex": "#EBEAE7",
+    "Name": "Brown Gray Very Light",
+    "RGB": [
+      235,
+      234,
+      231
+    ],
+    "Symbol": "⎍",
+    "Symbol_letter": "xx",
+    "Symbol_hex_code": "0x238D",
+    "bobbin_color": "black",
+    "luminance": 0.91763
+  },
+  "3031": {
+    "Hex": "#4B3C2A",
+    "Name": "Mocha Brown Very Dark",
+    "RGB": [
+      75,
+      60,
+      42
+    ],
+    "Symbol": "╗",
+    "Symbol_letter": "8f",
+    "Symbol_hex_code": "0x2557",
+    "bobbin_color": "white",
+    "luminance": 0.2427
+  },
+  "3032": {
+    "Hex": "#B39F8B",
+    "Name": "Mocha Brown Medium",
+    "RGB": [
+      179,
+      159,
+      139
+    ],
+    "Symbol": "⍱",
+    "Symbol_letter": "ff",
+    "Symbol_hex_code": "0x2371",
+    "bobbin_color": "black",
+    "luminance": 0.63454
+  },
+  "3033": {
+    "Hex": "#E3D8CC",
+    "Name": "Mocha Brown Very Light",
+    "RGB": [
+      227,
+      216,
+      204
+    ],
+    "Symbol": "╶",
+    "Symbol_letter": "eo",
+    "Symbol_hex_code": "0x2576",
+    "bobbin_color": "black",
+    "luminance": 0.85283
+  },
+  "304": {
+    "Hex": "#B71F33",
+    "Name": "Red Medium",
+    "RGB": [
+      183,
+      31,
+      51
+    ],
+    "Symbol": "⎂",
+    "Symbol_letter": "8u",
+    "Symbol_hex_code": "0x2382",
+    "bobbin_color": "white",
+    "luminance": 0.25396
+  },
+  "3041": {
+    "Hex": "#956F7C",
+    "Name": "Antique Violet Medium",
+    "RGB": [
+      149,
+      111,
+      124
+    ],
+    "Symbol": "↙",
+    "Symbol_letter": "8m",
+    "Symbol_hex_code": "0x2199",
+    "bobbin_color": "white",
+    "luminance": 0.47066
+  },
+  "3042": {
+    "Hex": "#B79DA7",
+    "Name": "Antique Violet Light",
+    "RGB": [
+      183,
+      157,
+      167
+    ],
+    "Symbol": "⌸",
+    "Symbol_letter": "3k",
+    "Symbol_hex_code": "0x2338",
+    "bobbin_color": "black",
+    "luminance": 0.64019
+  },
+  "3045": {
+    "Hex": "#BC966A",
+    "Name": "Yellow Beige Dark",
+    "RGB": [
+      188,
+      150,
+      106
+    ],
+    "Symbol": "⍲",
+    "Symbol_letter": "7d",
+    "Symbol_hex_code": "0x2372",
+    "bobbin_color": "black",
+    "luminance": 0.60746
+  },
+  "3046": {
+    "Hex": "#D8BC9A",
+    "Name": "Yellow Beige Medium",
+    "RGB": [
+      216,
+      188,
+      154
+    ],
+    "Symbol": "┋",
+    "Symbol_letter": "ic",
+    "Symbol_hex_code": "0x250B",
+    "bobbin_color": "black",
+    "luminance": 0.75097
+  },
+  "3047": {
+    "Hex": "#E7D6C1",
+    "Name": "Yellow Beige Light",
+    "RGB": [
+      231,
+      214,
+      193
+    ],
+    "Symbol": "┺",
+    "Symbol_letter": "uf",
+    "Symbol_hex_code": "0x253A",
+    "bobbin_color": "black",
+    "luminance": 0.84744
+  },
+  "3051": {
+    "Hex": "#5F6648",
+    "Name": "Green Gray Dark",
+    "RGB": [
+      95,
+      102,
+      72
+    ],
+    "Symbol": "⍜",
+    "Symbol_letter": "7z",
+    "Symbol_hex_code": "0x235C",
+    "bobbin_color": "white",
+    "luminance": 0.38567
+  },
+  "3052": {
+    "Hex": "#889268",
+    "Name": "Green Gray Medium",
+    "RGB": [
+      136,
+      146,
+      104
+    ],
+    "Symbol": "↮",
+    "Symbol_letter": "1m",
+    "Symbol_hex_code": "0x21AE",
+    "bobbin_color": "black",
+    "luminance": 0.55232
+  },
+  "3053": {
+    "Hex": "#9CA482",
+    "Name": "Green Gray",
+    "RGB": [
+      156,
+      164,
+      130
+    ],
+    "Symbol": "┽",
+    "Symbol_letter": "ln",
+    "Symbol_hex_code": "0x253D",
+    "bobbin_color": "black",
+    "luminance": 0.62684
+  },
+  "3064": {
+    "Hex": "#C48E70",
+    "Name": "Desert Sand",
+    "RGB": [
+      196,
+      142,
+      112
+    ],
+    "Symbol": "↦",
+    "Symbol_letter": "wu",
+    "Symbol_hex_code": "0x21A6",
+    "bobbin_color": "black",
+    "luminance": 0.59339
+  },
+  "307": {
+    "Hex": "#FDED54",
+    "Name": "Lemon",
+    "RGB": [
+      253,
+      237,
+      84
+    ],
+    "Symbol": "┙",
+    "Symbol_letter": "gx",
+    "Symbol_hex_code": "0x2519",
+    "bobbin_color": "black",
+    "luminance": 0.89943
+  },
+  "3072": {
+    "Hex": "#E6E8E8",
+    "Name": "Beaver Gray Very Light",
+    "RGB": [
+      230,
+      232,
+      232
+    ],
+    "Symbol": "⌻",
+    "Symbol_letter": "6f",
+    "Symbol_hex_code": "0x233B",
+    "bobbin_color": "black",
+    "luminance": 0.90814
+  },
+  "3078": {
+    "Hex": "#FDF9CD",
+    "Name": "Golden Yellow Very Light",
+    "RGB": [
+      253,
+      249,
+      205
+    ],
+    "Symbol": "⇷",
+    "Symbol_letter": "5i",
+    "Symbol_hex_code": "0x21F7",
+    "bobbin_color": "black",
+    "luminance": 0.96735
+  },
+  "309": {
+    "Hex": "#BA4A4A",
+    "Name": "Rose Dark",
+    "RGB": [
+      186,
+      74,
+      74
+    ],
+    "Symbol": "⇹",
+    "Symbol_letter": "66",
+    "Symbol_hex_code": "0x21F9",
+    "bobbin_color": "white",
+    "luminance": 0.38357
+  },
+  "31": {
+    "Hex": "#50518D",
+    "Name": "Blueberry",
+    "RGB": [
+      80,
+      81,
+      141
+    ],
+    "Symbol": "⇵",
+    "Symbol_letter": "88",
+    "Symbol_hex_code": "0x21F5",
+    "bobbin_color": "white",
+    "luminance": 0.3338
+  },
+  "310": {
+    "Hex": "#000000",
+    "Name": "Black",
+    "RGB": [
+      0,
+      0,
+      0
+    ],
+    "Symbol": "↡",
+    "Symbol_letter": "kk",
+    "Symbol_hex_code": "0x21A1",
+    "bobbin_color": "white",
+    "luminance": 0.0
+  },
+  "311": {
+    "Hex": "#1C5066",
+    "Name": "Wedgewood Ultra Very Dark",
+    "RGB": [
+      28,
+      80,
+      102
+    ],
+    "Symbol": "◡",
+    "Symbol_letter": "0g",
+    "Symbol_hex_code": "0x25E1",
+    "bobbin_color": "white",
+    "luminance": 0.2766
+  },
+  "312": {
+    "Hex": "#35668B",
+    "Name": "Baby Blue Very Dark",
+    "RGB": [
+      53,
+      102,
+      139
+    ],
+    "Symbol": "⍨",
+    "Symbol_letter": "pk",
+    "Symbol_hex_code": "0x2368",
+    "bobbin_color": "white",
+    "luminance": 0.36962
+  },
+  "315": {
+    "Hex": "#814952",
+    "Name": "Antique Mauve Medium Dark",
+    "RGB": [
+      129,
+      73,
+      82
+    ],
+    "Symbol": "╈",
+    "Symbol_letter": "4l",
+    "Symbol_hex_code": "0x2548",
+    "bobbin_color": "white",
+    "luminance": 0.33551
+  },
+  "316": {
+    "Hex": "#B7737F",
+    "Name": "Antique Mauve Medium",
+    "RGB": [
+      183,
+      115,
+      127
+    ],
+    "Symbol": "⌋",
+    "Symbol_letter": "sx",
+    "Symbol_hex_code": "0x230B",
+    "bobbin_color": "black",
+    "luminance": 0.51107
+  },
+  "317": {
+    "Hex": "#6C6C6C",
+    "Name": "Pewter Gray",
+    "RGB": [
+      108,
+      108,
+      108
+    ],
+    "Symbol": "⇮",
+    "Symbol_letter": "5g",
+    "Symbol_hex_code": "0x21EE",
+    "bobbin_color": "white",
+    "luminance": 0.42353
+  },
+  "318": {
+    "Hex": "#ABABAB",
+    "Name": "Steel Gray Light",
+    "RGB": [
+      171,
+      171,
+      171
+    ],
+    "Symbol": "⇶",
+    "Symbol_letter": "8n",
+    "Symbol_hex_code": "0x21F6",
+    "bobbin_color": "black",
+    "luminance": 0.67059
+  },
+  "319": {
+    "Hex": "#205F2E",
+    "Name": "Pistachio Grn Very Dark",
+    "RGB": [
+      32,
+      95,
+      46
+    ],
+    "Symbol": "↚",
+    "Symbol_letter": "io",
+    "Symbol_hex_code": "0x219A",
+    "bobbin_color": "white",
+    "luminance": 0.30615
+  },
+  "32": {
+    "Hex": "#4D2E8A",
+    "Name": "Blueberry Dark",
+    "RGB": [
+      77,
+      46,
+      138
+    ],
+    "Symbol": "◛",
+    "Symbol_letter": "ax",
+    "Symbol_hex_code": "0x25DB",
+    "bobbin_color": "white",
+    "luminance": 0.23229
+  },
+  "320": {
+    "Hex": "#69885A",
+    "Name": "Pistachio Green Medium",
+    "RGB": [
+      105,
+      136,
+      90
+    ],
+    "Symbol": "┠",
+    "Symbol_letter": "yu",
+    "Symbol_hex_code": "0x2520",
+    "bobbin_color": "white",
+    "luminance": 0.49446
+  },
+  "321": {
+    "Hex": "#C72B3B",
+    "Name": "Red",
+    "RGB": [
+      199,
+      43,
+      59
+    ],
+    "Symbol": "╔",
+    "Symbol_letter": "7r",
+    "Symbol_hex_code": "0x2554",
+    "bobbin_color": "white",
+    "luminance": 0.30322
+  },
+  "322": {
+    "Hex": "#5A8FB8",
+    "Name": "Baby Blue Dark",
+    "RGB": [
+      90,
+      143,
+      184
+    ],
+    "Symbol": "◶",
+    "Symbol_letter": "fl",
+    "Symbol_hex_code": "0x25F6",
+    "bobbin_color": "black",
+    "luminance": 0.52821
+  },
+  "326": {
+    "Hex": "#B33B4B",
+    "Name": "Rose Very Dark",
+    "RGB": [
+      179,
+      59,
+      75
+    ],
+    "Symbol": "╾",
+    "Symbol_letter": "wm",
+    "Symbol_hex_code": "0x257E",
+    "bobbin_color": "white",
+    "luminance": 0.33595
+  },
+  "327": {
+    "Hex": "#633666",
+    "Name": "Violet Dark",
+    "RGB": [
+      99,
+      54,
+      102
+    ],
+    "Symbol": "⍷",
+    "Symbol_letter": "3c",
+    "Symbol_hex_code": "0x2377",
+    "bobbin_color": "white",
+    "luminance": 0.26287
+  },
+  "33": {
+    "Hex": "#9C599C",
+    "Name": "Fuschia",
+    "RGB": [
+      156,
+      89,
+      158
+    ],
+    "Symbol": "┻",
+    "Symbol_letter": "dl",
+    "Symbol_hex_code": "0x253B",
+    "bobbin_color": "white",
+    "luminance": 0.42442
+  },
+  "3325": {
+    "Hex": "#B8D2E6",
+    "Name": "Baby Blue Light",
+    "RGB": [
+      184,
+      210,
+      230
+    ],
+    "Symbol": "┭",
+    "Symbol_letter": "ad",
+    "Symbol_hex_code": "0x252D",
+    "bobbin_color": "black",
+    "luminance": 0.80752
+  },
+  "3326": {
+    "Hex": "#FBADB4",
+    "Name": "Rose Light",
+    "RGB": [
+      251,
+      173,
+      180
+    ],
+    "Symbol": "╨",
+    "Symbol_letter": "3h",
+    "Symbol_hex_code": "0x2568",
+    "bobbin_color": "black",
+    "luminance": 0.74544
+  },
+  "3328": {
+    "Hex": "#E36D6D",
+    "Name": "Salmon Dark",
+    "RGB": [
+      227,
+      109,
+      109
+    ],
+    "Symbol": "◢",
+    "Symbol_letter": "tx",
+    "Symbol_hex_code": "0x25E2",
+    "bobbin_color": "black",
+    "luminance": 0.52583
+  },
+  "333": {
+    "Hex": "#5C5478",
+    "Name": "Blue Violet Very Dark",
+    "RGB": [
+      92,
+      84,
+      120
+    ],
+    "Symbol": "┘",
+    "Symbol_letter": "uj",
+    "Symbol_hex_code": "0x2518",
+    "bobbin_color": "white",
+    "luminance": 0.34627
+  },
+  "334": {
+    "Hex": "#739FC1",
+    "Name": "Baby Blue Medium",
+    "RGB": [
+      115,
+      159,
+      193
+    ],
+    "Symbol": "⎖",
+    "Symbol_letter": "fb",
+    "Symbol_hex_code": "0x2396",
+    "bobbin_color": "black",
+    "luminance": 0.59647
+  },
+  "3340": {
+    "Hex": "#FF836F",
+    "Name": "Apricot Medium",
+    "RGB": [
+      255,
+      131,
+      111
+    ],
+    "Symbol": "〈",
+    "Symbol_letter": "jk",
+    "Symbol_hex_code": "0x2329",
+    "bobbin_color": "black",
+    "luminance": 0.61144
+  },
+  "3341": {
+    "Hex": "#FCAB98",
+    "Name": "Apricot",
+    "RGB": [
+      252,
+      171,
+      152
+    ],
+    "Symbol": "╲",
+    "Symbol_letter": "9i",
+    "Symbol_hex_code": "0x2572",
+    "bobbin_color": "black",
+    "luminance": 0.73274
+  },
+  "3345": {
+    "Hex": "#1B5915",
+    "Name": "Hunter Green Dark",
+    "RGB": [
+      27,
+      89,
+      21
+    ],
+    "Symbol": "⇂",
+    "Symbol_letter": "1r",
+    "Symbol_hex_code": "0x21C2",
+    "bobbin_color": "white",
+    "luminance": 0.27808
+  },
+  "3346": {
+    "Hex": "#406A3A",
+    "Name": "Hunter Green",
+    "RGB": [
+      64,
+      106,
+      58
+    ],
+    "Symbol": "⍶",
+    "Symbol_letter": "qd",
+    "Symbol_hex_code": "0x2376",
+    "bobbin_color": "white",
+    "luminance": 0.36708
+  },
+  "3347": {
+    "Hex": "#71935C",
+    "Name": "Yellow Green Medium",
+    "RGB": [
+      113,
+      147,
+      92
+    ],
+    "Symbol": "⍩",
+    "Symbol_letter": "kz",
+    "Symbol_hex_code": "0x2369",
+    "bobbin_color": "black",
+    "luminance": 0.53255
+  },
+  "3348": {
+    "Hex": "#CCD9B1",
+    "Name": "Yellow Green Light",
+    "RGB": [
+      204,
+      217,
+      177
+    ],
+    "Symbol": "⇭",
+    "Symbol_letter": "ij",
+    "Symbol_hex_code": "0x21ED",
+    "bobbin_color": "black",
+    "luminance": 0.82882
+  },
+  "335": {
+    "Hex": "#EE546E",
+    "Name": "Rose",
+    "RGB": [
+      238,
+      84,
+      110
+    ],
+    "Symbol": "⌿",
+    "Symbol_letter": "cb",
+    "Symbol_hex_code": "0x233F",
+    "bobbin_color": "white",
+    "luminance": 0.46517
+  },
+  "3350": {
+    "Hex": "#BC4365",
+    "Name": "Dusty Rose Ultra Dark",
+    "RGB": [
+      188,
+      67,
+      101
+    ],
+    "Symbol": "◿",
+    "Symbol_letter": "gk",
+    "Symbol_hex_code": "0x25FF",
+    "bobbin_color": "white",
+    "luminance": 0.37325
+  },
+  "3354": {
+    "Hex": "#E4A6AC",
+    "Name": "Dusty Rose Light",
+    "RGB": [
+      228,
+      166,
+      172
+    ],
+    "Symbol": "┒",
+    "Symbol_letter": "tu",
+    "Symbol_hex_code": "0x2512",
+    "bobbin_color": "black",
+    "luminance": 0.70437
+  },
+  "336": {
+    "Hex": "#253B73",
+    "Name": "Navy Blue",
+    "RGB": [
+      37,
+      59,
+      115
+    ],
+    "Symbol": "⇛",
+    "Symbol_letter": "ul",
+    "Symbol_hex_code": "0x21DB",
+    "bobbin_color": "white",
+    "luminance": 0.22889
+  },
+  "3362": {
+    "Hex": "#5E6B47",
+    "Name": "Pine Green Dark",
+    "RGB": [
+      94,
+      107,
+      71
+    ],
+    "Symbol": "⎠",
+    "Symbol_letter": "4q",
+    "Symbol_hex_code": "0x23A0",
+    "bobbin_color": "white",
+    "luminance": 0.39858
+  },
+  "3363": {
+    "Hex": "#728256",
+    "Name": "Pine Green Medium",
+    "RGB": [
+      114,
+      130,
+      86
+    ],
+    "Symbol": "⍾",
+    "Symbol_letter": "gh",
+    "Symbol_hex_code": "0x237E",
+    "bobbin_color": "white",
+    "luminance": 0.48401
+  },
+  "3364": {
+    "Hex": "#83975F",
+    "Name": "Pine Green",
+    "RGB": [
+      131,
+      151,
+      95
+    ],
+    "Symbol": "↶",
+    "Symbol_letter": "3v",
+    "Symbol_hex_code": "0x21B6",
+    "bobbin_color": "black",
+    "luminance": 0.55963
+  },
+  "3371": {
+    "Hex": "#1E1108",
+    "Name": "Black Brown",
+    "RGB": [
+      30,
+      17,
+      8
+    ],
+    "Symbol": "⌏",
+    "Symbol_letter": "0j",
+    "Symbol_hex_code": "0x230F",
+    "bobbin_color": "white",
+    "luminance": 0.07496
+  },
+  "34": {
+    "Hex": "#7D3064",
+    "Name": "Fuschia Dark",
+    "RGB": [
+      125,
+      48,
+      100
+    ],
+    "Symbol": "╛",
+    "Symbol_letter": "8p",
+    "Symbol_hex_code": "0x255B",
+    "bobbin_color": "white",
+    "luminance": 0.26716
+  },
+  "340": {
+    "Hex": "#ADA7C7",
+    "Name": "Blue Violet Medium",
+    "RGB": [
+      173,
+      167,
+      199
+    ],
+    "Symbol": "↧",
+    "Symbol_letter": "5k",
+    "Symbol_hex_code": "0x21A7",
+    "bobbin_color": "black",
+    "luminance": 0.66896
+  },
+  "341": {
+    "Hex": "#B7BFDD",
+    "Name": "Blue Violet Light",
+    "RGB": [
+      183,
+      191,
+      221
+    ],
+    "Symbol": "┈",
+    "Symbol_letter": "7m",
+    "Symbol_hex_code": "0x2508",
+    "bobbin_color": "black",
+    "luminance": 0.75084
+  },
+  "347": {
+    "Hex": "#BF2D2D",
+    "Name": "Salmon Very Dark",
+    "RGB": [
+      191,
+      45,
+      45
+    ],
+    "Symbol": "╰",
+    "Symbol_letter": "2m",
+    "Symbol_hex_code": "0x2570",
+    "bobbin_color": "white",
+    "luminance": 0.29819
+  },
+  "349": {
+    "Hex": "#D21035",
+    "Name": "Coral Dark",
+    "RGB": [
+      210,
+      16,
+      53
+    ],
+    "Symbol": "│",
+    "Symbol_letter": "qs",
+    "Symbol_hex_code": "0x2502",
+    "bobbin_color": "white",
+    "luminance": 0.23496
+  },
+  "35": {
+    "Hex": "#46052D",
+    "Name": "Fuschia Very Dark",
+    "RGB": [
+      70,
+      5,
+      45
+    ],
+    "Symbol": "├",
+    "Symbol_letter": "ll",
+    "Symbol_hex_code": "0x251C",
+    "bobbin_color": "white",
+    "luminance": 0.08513
+  },
+  "350": {
+    "Hex": "#E04848",
+    "Name": "Coral Medium",
+    "RGB": [
+      224,
+      72,
+      72
+    ],
+    "Symbol": "╥",
+    "Symbol_letter": "am",
+    "Symbol_hex_code": "0x2565",
+    "bobbin_color": "white",
+    "luminance": 0.40908
+  },
+  "351": {
+    "Hex": "#E96A67",
+    "Name": "Coral",
+    "RGB": [
+      233,
+      106,
+      103
+    ],
+    "Symbol": "▫",
+    "Symbol_letter": "op",
+    "Symbol_hex_code": "0x25AB",
+    "bobbin_color": "black",
+    "luminance": 0.52072
+  },
+  "352": {
+    "Hex": "#FD9C97",
+    "Name": "Coral Light",
+    "RGB": [
+      253,
+      156,
+      151
+    ],
+    "Symbol": "⍑",
+    "Symbol_letter": "0y",
+    "Symbol_hex_code": "0x2351",
+    "bobbin_color": "black",
+    "luminance": 0.69122
+  },
+  "353": {
+    "Hex": "#FED7CC",
+    "Name": "Peach",
+    "RGB": [
+      254,
+      215,
+      204
+    ],
+    "Symbol": "↸",
+    "Symbol_letter": "40",
+    "Symbol_hex_code": "0x21B8",
+    "bobbin_color": "black",
+    "luminance": 0.87254
+  },
+  "355": {
+    "Hex": "#984436",
+    "Name": "Terra Cotta Dark",
+    "RGB": [
+      152,
+      68,
+      54
+    ],
+    "Symbol": "⎉",
+    "Symbol_letter": "6x",
+    "Symbol_hex_code": "0x2389",
+    "bobbin_color": "white",
+    "luminance": 0.33274
+  },
+  "356": {
+    "Hex": "#C56A5B",
+    "Name": "Terra Cotta Medium",
+    "RGB": [
+      197,
+      106,
+      91
+    ],
+    "Symbol": "⎊",
+    "Symbol_letter": "if",
+    "Symbol_hex_code": "0x238A",
+    "bobbin_color": "white",
+    "luminance": 0.48731
+  },
+  "3607": {
+    "Hex": "#C54989",
+    "Name": "Plum Light",
+    "RGB": [
+      197,
+      73,
+      137
+    ],
+    "Symbol": "⍆",
+    "Symbol_letter": "hj",
+    "Symbol_hex_code": "0x2346",
+    "bobbin_color": "white",
+    "luminance": 0.40778
+  },
+  "3608": {
+    "Hex": "#EA9CC4",
+    "Name": "Plum Very Light",
+    "RGB": [
+      234,
+      156,
+      196
+    ],
+    "Symbol": "⌅",
+    "Symbol_letter": "jn",
+    "Symbol_hex_code": "0x2305",
+    "bobbin_color": "black",
+    "luminance": 0.68812
+  },
+  "3609": {
+    "Hex": "#F4AED7",
+    "Name": "Plum Ultra Light",
+    "RGB": [
+      244,
+      174,
+      213
+    ],
+    "Symbol": "┓",
+    "Symbol_letter": "qz",
+    "Symbol_hex_code": "0x2513",
+    "bobbin_color": "black",
+    "luminance": 0.75176
+  },
+  "367": {
+    "Hex": "#617A52",
+    "Name": "Pistachio Green Dark",
+    "RGB": [
+      97,
+      122,
+      82
+    ],
+    "Symbol": "⎜",
+    "Symbol_letter": "pd",
+    "Symbol_hex_code": "0x239C",
+    "bobbin_color": "white",
+    "luminance": 0.44626
+  },
+  "368": {
+    "Hex": "#A6C298",
+    "Name": "Pistachio Green Light",
+    "RGB": [
+      166,
+      194,
+      152
+    ],
+    "Symbol": "▲",
+    "Symbol_letter": "0n",
+    "Symbol_hex_code": "0x25B2",
+    "bobbin_color": "black",
+    "luminance": 0.72555
+  },
+  "3685": {
+    "Hex": "#881531",
+    "Name": "Mauve Very Dark",
+    "RGB": [
+      136,
+      21,
+      49
+    ],
+    "Symbol": "⎙",
+    "Symbol_letter": "10",
+    "Symbol_hex_code": "0x2399",
+    "bobbin_color": "white",
+    "luminance": 0.18616
+  },
+  "3687": {
+    "Hex": "#C96B70",
+    "Name": "Mauve",
+    "RGB": [
+      201,
+      107,
+      112
+    ],
+    "Symbol": "╬",
+    "Symbol_letter": "1y",
+    "Symbol_hex_code": "0x256C",
+    "bobbin_color": "white",
+    "luminance": 0.49939
+  },
+  "3688": {
+    "Hex": "#E7A9AC",
+    "Name": "Mauve Medium",
+    "RGB": [
+      231,
+      169,
+      172
+    ],
+    "Symbol": "⍁",
+    "Symbol_letter": "sh",
+    "Symbol_hex_code": "0x2341",
+    "bobbin_color": "black",
+    "luminance": 0.71529
+  },
+  "3689": {
+    "Hex": "#FBBFC2",
+    "Name": "Mauve Light",
+    "RGB": [
+      251,
+      191,
+      194
+    ],
+    "Symbol": "⇯",
+    "Symbol_letter": "ra",
+    "Symbol_hex_code": "0x21EF",
+    "bobbin_color": "black",
+    "luminance": 0.79989
+  },
+  "369": {
+    "Hex": "#D7EDCC",
+    "Name": "Pistachio Green Very Light",
+    "RGB": [
+      215,
+      237,
+      204
+    ],
+    "Symbol": "↷",
+    "Symbol_letter": "2b",
+    "Symbol_hex_code": "0x21B7",
+    "bobbin_color": "black",
+    "luminance": 0.90173
+  },
+  "370": {
+    "Hex": "#B89D64",
+    "Name": "Mustard Medium",
+    "RGB": [
+      184,
+      157,
+      100
+    ],
+    "Symbol": "⌥",
+    "Symbol_letter": "1x",
+    "Symbol_hex_code": "0x2325",
+    "bobbin_color": "black",
+    "luminance": 0.62206
+  },
+  "3705": {
+    "Hex": "#FF7992",
+    "Name": "Melon Dark",
+    "RGB": [
+      255,
+      121,
+      146
+    ],
+    "Symbol": "⇅",
+    "Symbol_letter": "0s",
+    "Symbol_hex_code": "0x21C5",
+    "bobbin_color": "black",
+    "luminance": 0.59331
+  },
+  "3706": {
+    "Hex": "#FFADBC",
+    "Name": "Melon Medium",
+    "RGB": [
+      255,
+      173,
+      188
+    ],
+    "Symbol": "↿",
+    "Symbol_letter": "5r",
+    "Symbol_hex_code": "0x21BF",
+    "bobbin_color": "black",
+    "luminance": 0.75104
+  },
+  "3708": {
+    "Hex": "#FFCBD5",
+    "Name": "Melon Light",
+    "RGB": [
+      255,
+      203,
+      213
+    ],
+    "Symbol": "╌",
+    "Symbol_letter": "6m",
+    "Symbol_hex_code": "0x254C",
+    "bobbin_color": "black",
+    "luminance": 0.84226
+  },
+  "371": {
+    "Hex": "#BFA671",
+    "Name": "Mustard",
+    "RGB": [
+      191,
+      166,
+      113
+    ],
+    "Symbol": "▶",
+    "Symbol_letter": "5s",
+    "Symbol_hex_code": "0x25B6",
+    "bobbin_color": "black",
+    "luminance": 0.65682
+  },
+  "3712": {
+    "Hex": "#F18787",
+    "Name": "Salmon Medium",
+    "RGB": [
+      241,
+      135,
+      135
+    ],
+    "Symbol": "⌡",
+    "Symbol_letter": "yb",
+    "Symbol_hex_code": "0x2321",
+    "bobbin_color": "black",
+    "luminance": 0.61779
+  },
+  "3713": {
+    "Hex": "#FFE2E2",
+    "Name": "Salmon Very Light",
+    "RGB": [
+      255,
+      226,
+      226
+    ],
+    "Symbol": "⍛",
+    "Symbol_letter": "13",
+    "Symbol_hex_code": "0x235B",
+    "bobbin_color": "black",
+    "luminance": 0.91045
+  },
+  "3716": {
+    "Hex": "#FFBDBD",
+    "Name": "Dusty Rose Medium Very Light",
+    "RGB": [
+      255,
+      189,
+      189
+    ],
+    "Symbol": "↠",
+    "Symbol_letter": "80",
+    "Symbol_hex_code": "0x21A0",
+    "bobbin_color": "black",
+    "luminance": 0.7962
+  },
+  "372": {
+    "Hex": "#CCB784",
+    "Name": "Mustard Light",
+    "RGB": [
+      204,
+      183,
+      132
+    ],
+    "Symbol": "⍭",
+    "Symbol_letter": "dg",
+    "Symbol_hex_code": "0x236D",
+    "bobbin_color": "black",
+    "luminance": 0.72072
+  },
+  "3721": {
+    "Hex": "#A14B51",
+    "Name": "Shell Pink Dark",
+    "RGB": [
+      161,
+      75,
+      81
+    ],
+    "Symbol": "⇬",
+    "Symbol_letter": "0a",
+    "Symbol_hex_code": "0x21EC",
+    "bobbin_color": "white",
+    "luminance": 0.36752
+  },
+  "3722": {
+    "Hex": "#BC6C64",
+    "Name": "Shell Pink Medium",
+    "RGB": [
+      188,
+      108,
+      100
+    ],
+    "Symbol": "╳",
+    "Symbol_letter": "ol",
+    "Symbol_hex_code": "0x2573",
+    "bobbin_color": "white",
+    "luminance": 0.48796
+  },
+  "3726": {
+    "Hex": "#9B5B66",
+    "Name": "Antique Mauve Dark",
+    "RGB": [
+      155,
+      91,
+      102
+    ],
+    "Symbol": "┝",
+    "Symbol_letter": "5a",
+    "Symbol_hex_code": "0x251D",
+    "bobbin_color": "white",
+    "luminance": 0.41334
+  },
+  "3727": {
+    "Hex": "#DBA9B2",
+    "Name": "Antique Mauve Light",
+    "RGB": [
+      219,
+      169,
+      178
+    ],
+    "Symbol": "▷",
+    "Symbol_letter": "30",
+    "Symbol_hex_code": "0x25B7",
+    "bobbin_color": "black",
+    "luminance": 0.70698
+  },
+  "3731": {
+    "Hex": "#DA6783",
+    "Name": "Dusty Rose Very Dark",
+    "RGB": [
+      218,
+      103,
+      131
+    ],
+    "Symbol": "┍",
+    "Symbol_letter": "yz",
+    "Symbol_hex_code": "0x250D",
+    "bobbin_color": "black",
+    "luminance": 0.50773
+  },
+  "3733": {
+    "Hex": "#E8879B",
+    "Name": "Dusty Rose",
+    "RGB": [
+      232,
+      135,
+      155
+    ],
+    "Symbol": "⍺",
+    "Symbol_letter": "78",
+    "Symbol_hex_code": "0x237A",
+    "bobbin_color": "black",
+    "luminance": 0.61595
+  },
+  "3740": {
+    "Hex": "#785762",
+    "Name": "Antique Violet Dark",
+    "RGB": [
+      120,
+      87,
+      98
+    ],
+    "Symbol": "↭",
+    "Symbol_letter": "dn",
+    "Symbol_hex_code": "0x21AD",
+    "bobbin_color": "white",
+    "luminance": 0.3718
+  },
+  "3743": {
+    "Hex": "#D7CBD3",
+    "Name": "Antique Violet Very Light",
+    "RGB": [
+      215,
+      203,
+      211
+    ],
+    "Symbol": "┾",
+    "Symbol_letter": "5v",
+    "Symbol_hex_code": "0x253E",
+    "bobbin_color": "black",
+    "luminance": 0.80835
+  },
+  "3746": {
+    "Hex": "#776B98",
+    "Name": "Blue Violet Dark",
+    "RGB": [
+      119,
+      107,
+      152
+    ],
+    "Symbol": "⍙",
+    "Symbol_letter": "4c",
+    "Symbol_hex_code": "0x2359",
+    "bobbin_color": "white",
+    "luminance": 0.44235
+  },
+  "3747": {
+    "Hex": "#D3D7ED",
+    "Name": "Blue Violet Very Light",
+    "RGB": [
+      211,
+      215,
+      237
+    ],
+    "Symbol": "◆",
+    "Symbol_letter": "qn",
+    "Symbol_hex_code": "0x25C6",
+    "bobbin_color": "black",
+    "luminance": 0.84603
+  },
+  "3750": {
+    "Hex": "#384C5E",
+    "Name": "Antique Blue Very Dark",
+    "RGB": [
+      56,
+      76,
+      94
+    ],
+    "Symbol": "⍈",
+    "Symbol_letter": "ah",
+    "Symbol_hex_code": "0x2348",
+    "bobbin_color": "white",
+    "luminance": 0.28646
+  },
+  "3752": {
+    "Hex": "#C7D1DB",
+    "Name": "Antique Blue Very Light",
+    "RGB": [
+      199,
+      209,
+      219
+    ],
+    "Symbol": "◰",
+    "Symbol_letter": "iv",
+    "Symbol_hex_code": "0x25F0",
+    "bobbin_color": "black",
+    "luminance": 0.8141
+  },
+  "3753": {
+    "Hex": "#DBE2E9",
+    "Name": "Antique Blue Ultra Very Light",
+    "RGB": [
+      219,
+      226,
+      233
+    ],
+    "Symbol": "↱",
+    "Symbol_letter": "3s",
+    "Symbol_hex_code": "0x21B1",
+    "bobbin_color": "black",
+    "luminance": 0.88242
+  },
+  "3755": {
+    "Hex": "#92B4CE",
+    "Name": "Baby Blue",
+    "RGB": [
+      147,
+      180,
+      206
+    ],
+    "Symbol": "⇄",
+    "Symbol_letter": "bn",
+    "Symbol_hex_code": "0x21C4",
+    "bobbin_color": "black",
+    "luminance": 0.68573
+  },
+  "3756": {
+    "Hex": "#EEFCFC",
+    "Name": "Baby Blue Ultra Very Light",
+    "RGB": [
+      238,
+      252,
+      252
+    ],
+    "Symbol": "◯",
+    "Symbol_letter": "9r",
+    "Symbol_hex_code": "0x25EF",
+    "bobbin_color": "black",
+    "luminance": 0.97656
+  },
+  "3760": {
+    "Hex": "#3E85A2",
+    "Name": "Wedgewood Medium",
+    "RGB": [
+      62,
+      133,
+      162
+    ],
+    "Symbol": "▸",
+    "Symbol_letter": "4a",
+    "Symbol_hex_code": "0x25B8",
+    "bobbin_color": "white",
+    "luminance": 0.47059
+  },
+  "3761": {
+    "Hex": "#ACD8E2",
+    "Name": "Sky Blue Light",
+    "RGB": [
+      172,
+      216,
+      226
+    ],
+    "Symbol": "⍮",
+    "Symbol_letter": "1j",
+    "Symbol_hex_code": "0x236E",
+    "bobbin_color": "black",
+    "luminance": 0.81321
+  },
+  "3765": {
+    "Hex": "#347F8C",
+    "Name": "Peacock Blue Very Dark",
+    "RGB": [
+      52,
+      127,
+      140
+    ],
+    "Symbol": "⍖",
+    "Symbol_letter": "us",
+    "Symbol_hex_code": "0x2356",
+    "bobbin_color": "white",
+    "luminance": 0.43919
+  },
+  "3766": {
+    "Hex": "#99CFD9",
+    "Name": "Peacock Blue Light",
+    "RGB": [
+      153,
+      207,
+      217
+    ],
+    "Symbol": "┦",
+    "Symbol_letter": "wp",
+    "Symbol_hex_code": "0x2526",
+    "bobbin_color": "black",
+    "luminance": 0.76957
+  },
+  "3768": {
+    "Hex": "#657F7F",
+    "Name": "Gray Green Dark",
+    "RGB": [
+      101,
+      127,
+      127
+    ],
+    "Symbol": "⍻",
+    "Symbol_letter": "7a",
+    "Symbol_hex_code": "0x237B",
+    "bobbin_color": "white",
+    "luminance": 0.47636
+  },
+  "3770": {
+    "Hex": "#FFEEE3",
+    "Name": "Tawny Vy Light",
+    "RGB": [
+      255,
+      238,
+      227
+    ],
+    "Symbol": "╮",
+    "Symbol_letter": "49",
+    "Symbol_hex_code": "0x256E",
+    "bobbin_color": "black",
+    "luminance": 0.94439
+  },
+  "3771": {
+    "Hex": "#F4BBA9",
+    "Name": "Terra Cotta Ultra Very Light",
+    "RGB": [
+      244,
+      187,
+      169
+    ],
+    "Symbol": "⇐",
+    "Symbol_letter": "rx",
+    "Symbol_hex_code": "0x21D0",
+    "bobbin_color": "black",
+    "luminance": 0.77576
+  },
+  "3772": {
+    "Hex": "#A06C50",
+    "Name": "Desert Sand Very Dark",
+    "RGB": [
+      160,
+      108,
+      80
+    ],
+    "Symbol": "┖",
+    "Symbol_letter": "xn",
+    "Symbol_hex_code": "0x2516",
+    "bobbin_color": "white",
+    "luminance": 0.45896
+  },
+  "3773": {
+    "Hex": "#B67552",
+    "Name": "Desert Sand Dark",
+    "RGB": [
+      182,
+      117,
+      82
+    ],
+    "Symbol": "◜",
+    "Symbol_letter": "ab",
+    "Symbol_hex_code": "0x25DC",
+    "bobbin_color": "black",
+    "luminance": 0.50311
+  },
+  "3774": {
+    "Hex": "#F3E1D7",
+    "Name": "Desert Sand Very Light",
+    "RGB": [
+      243,
+      225,
+      215
+    ],
+    "Symbol": "╸",
+    "Symbol_letter": "9d",
+    "Symbol_hex_code": "0x2578",
+    "bobbin_color": "black",
+    "luminance": 0.89453
+  },
+  "3776": {
+    "Hex": "#CF7939",
+    "Name": "Mahogany Light",
+    "RGB": [
+      207,
+      121,
+      57
+    ],
+    "Symbol": "↥",
+    "Symbol_letter": "pv",
+    "Symbol_hex_code": "0x21A5",
+    "bobbin_color": "black",
+    "luminance": 0.52809
+  },
+  "3777": {
+    "Hex": "#863022",
+    "Name": "Terra Cotta Very Dark",
+    "RGB": [
+      134,
+      48,
+      34
+    ],
+    "Symbol": "⟰",
+    "Symbol_letter": "2w",
+    "Symbol_hex_code": "0x27F0",
+    "bobbin_color": "white",
+    "luminance": 0.25597
+  },
+  "3778": {
+    "Hex": "#D98978",
+    "Name": "Terra Cotta Light",
+    "RGB": [
+      217,
+      137,
+      120
+    ],
+    "Symbol": "┊",
+    "Symbol_letter": "en",
+    "Symbol_hex_code": "0x250A",
+    "bobbin_color": "black",
+    "luminance": 0.59914
+  },
+  "3779": {
+    "Hex": "#F8CAC8",
+    "Name": "Rosewood Ultra Very Light",
+    "RGB": [
+      248,
+      202,
+      200
+    ],
+    "Symbol": "⌈",
+    "Symbol_letter": "fh",
+    "Symbol_hex_code": "0x2308",
+    "bobbin_color": "black",
+    "luminance": 0.82994
+  },
+  "3781": {
+    "Hex": "#6B5743",
+    "Name": "Mocha Brown Dark",
+    "RGB": [
+      107,
+      87,
+      67
+    ],
+    "Symbol": "╄",
+    "Symbol_letter": "26",
+    "Symbol_hex_code": "0x2544",
+    "bobbin_color": "white",
+    "luminance": 0.35219
+  },
+  "3782": {
+    "Hex": "#D2BCA6",
+    "Name": "Mocha Brown Light",
+    "RGB": [
+      210,
+      188,
+      166
+    ],
+    "Symbol": "●",
+    "Symbol_letter": "ya",
+    "Symbol_hex_code": "0x25CF",
+    "bobbin_color": "black",
+    "luminance": 0.74937
+  },
+  "3787": {
+    "Hex": "#625D50",
+    "Name": "Brown Gray Dark",
+    "RGB": [
+      98,
+      93,
+      80
+    ],
+    "Symbol": "→",
+    "Symbol_letter": "7f",
+    "Symbol_hex_code": "0x2192",
+    "bobbin_color": "white",
+    "luminance": 0.36519
+  },
+  "3790": {
+    "Hex": "#7F6A55",
+    "Name": "Beige Gray Ultra Dark",
+    "RGB": [
+      127,
+      106,
+      85
+    ],
+    "Symbol": "╿",
+    "Symbol_letter": "7e",
+    "Symbol_hex_code": "0x257F",
+    "bobbin_color": "white",
+    "luminance": 0.42725
+  },
+  "3799": {
+    "Hex": "#424242",
+    "Name": "Pewter Gray Very Dark",
+    "RGB": [
+      66,
+      66,
+      66
+    ],
+    "Symbol": "⌼",
+    "Symbol_letter": "rv",
+    "Symbol_hex_code": "0x233C",
+    "bobbin_color": "white",
+    "luminance": 0.25882
+  },
+  "3801": {
+    "Hex": "#E74967",
+    "Name": "Melon Very Dark",
+    "RGB": [
+      231,
+      73,
+      103
+    ],
+    "Symbol": "⍯",
+    "Symbol_letter": "67",
+    "Symbol_hex_code": "0x236F",
+    "bobbin_color": "white",
+    "luminance": 0.4265
+  },
+  "3802": {
+    "Hex": "#714149",
+    "Name": "Antique Mauve Very Darkv",
+    "RGB": [
+      113,
+      65,
+      73
+    ],
+    "Symbol": "↰",
+    "Symbol_letter": "5u",
+    "Symbol_hex_code": "0x21B0",
+    "bobbin_color": "white",
+    "luminance": 0.29719
+  },
+  "3803": {
+    "Hex": "#AB3357",
+    "Name": "Mauve Dark",
+    "RGB": [
+      171,
+      51,
+      87
+    ],
+    "Symbol": "⇡",
+    "Symbol_letter": "6w",
+    "Symbol_hex_code": "0x21E1",
+    "bobbin_color": "white",
+    "luminance": 0.31024
+  },
+  "3804": {
+    "Hex": "#E02876",
+    "Name": "Cyclamen Pink Dark",
+    "RGB": [
+      224,
+      40,
+      118
+    ],
+    "Symbol": "⍄",
+    "Symbol_letter": "sd",
+    "Symbol_hex_code": "0x2344",
+    "bobbin_color": "white",
+    "luminance": 0.33235
+  },
+  "3805": {
+    "Hex": "#F3478B",
+    "Name": "Cyclamen Pink",
+    "RGB": [
+      243,
+      71,
+      139
+    ],
+    "Symbol": "○",
+    "Symbol_letter": "5e",
+    "Symbol_hex_code": "0x25CB",
+    "bobbin_color": "white",
+    "luminance": 0.44109
+  },
+  "3806": {
+    "Hex": "#FF8CAE",
+    "Name": "Cyclamen Pink Light",
+    "RGB": [
+      255,
+      140,
+      174
+    ],
+    "Symbol": "⍒",
+    "Symbol_letter": "yv",
+    "Symbol_hex_code": "0x2352",
+    "bobbin_color": "black",
+    "luminance": 0.65452
+  },
+  "3807": {
+    "Hex": "#60678C",
+    "Name": "Cornflower Blue",
+    "RGB": [
+      96,
+      103,
+      140
+    ],
+    "Symbol": "▹",
+    "Symbol_letter": "3e",
+    "Symbol_hex_code": "0x25B9",
+    "bobbin_color": "white",
+    "luminance": 0.40856
+  },
+  "3808": {
+    "Hex": "#366970",
+    "Name": "Turquoise Ultra Very Dark",
+    "RGB": [
+      54,
+      105,
+      112
+    ],
+    "Symbol": "⌌",
+    "Symbol_letter": "9y",
+    "Symbol_hex_code": "0x230C",
+    "bobbin_color": "white",
+    "luminance": 0.37123
+  },
+  "3809": {
+    "Hex": "#3F7C85",
+    "Name": "Turquoise Vy Dark",
+    "RGB": [
+      63,
+      124,
+      133
+    ],
+    "Symbol": "⍂",
+    "Symbol_letter": "sv",
+    "Symbol_hex_code": "0x2342",
+    "bobbin_color": "white",
+    "luminance": 0.43797
+  },
+  "3810": {
+    "Hex": "#488E9A",
+    "Name": "Turquoise Dark",
+    "RGB": [
+      72,
+      142,
+      154
+    ],
+    "Symbol": "⌎",
+    "Symbol_letter": "0p",
+    "Symbol_hex_code": "0x230E",
+    "bobbin_color": "black",
+    "luminance": 0.5019
+  },
+  "3811": {
+    "Hex": "#BCE3E6",
+    "Name": "Turquoise Very Light",
+    "RGB": [
+      188,
+      227,
+      230
+    ],
+    "Symbol": "◍",
+    "Symbol_letter": "1g",
+    "Symbol_hex_code": "0x25CD",
+    "bobbin_color": "black",
+    "luminance": 0.85853
+  },
+  "3812": {
+    "Hex": "#2F8C84",
+    "Name": "Sea Green Very Dark",
+    "RGB": [
+      47,
+      140,
+      132
+    ],
+    "Symbol": "▴",
+    "Symbol_letter": "rd",
+    "Symbol_hex_code": "0x25B4",
+    "bobbin_color": "white",
+    "luminance": 0.46922
+  },
+  "3813": {
+    "Hex": "#B2D4BD",
+    "Name": "Blue Green Light",
+    "RGB": [
+      178,
+      212,
+      189
+    ],
+    "Symbol": "┧",
+    "Symbol_letter": "sm",
+    "Symbol_hex_code": "0x2527",
+    "bobbin_color": "black",
+    "luminance": 0.79651
+  },
+  "3814": {
+    "Hex": "#508B7D",
+    "Name": "Aquamarine",
+    "RGB": [
+      80,
+      139,
+      125
+    ],
+    "Symbol": "↓",
+    "Symbol_letter": "zm",
+    "Symbol_hex_code": "0x2193",
+    "bobbin_color": "white",
+    "luminance": 0.49194
+  },
+  "3815": {
+    "Hex": "#477759",
+    "Name": "Celadon Green Dark",
+    "RGB": [
+      71,
+      119,
+      89
+    ],
+    "Symbol": "⌰",
+    "Symbol_letter": "el",
+    "Symbol_hex_code": "0x2330",
+    "bobbin_color": "white",
+    "luminance": 0.41815
+  },
+  "3816": {
+    "Hex": "#65A57D",
+    "Name": "Celadon Green",
+    "RGB": [
+      101,
+      165,
+      125
+    ],
+    "Symbol": "⇜",
+    "Symbol_letter": "ry",
+    "Symbol_hex_code": "0x21DC",
+    "bobbin_color": "black",
+    "luminance": 0.58237
+  },
+  "3817": {
+    "Hex": "#99C3AA",
+    "Name": "Celadon Green Light",
+    "RGB": [
+      153,
+      195,
+      170
+    ],
+    "Symbol": "⌴",
+    "Symbol_letter": "bb",
+    "Symbol_hex_code": "0x2334",
+    "bobbin_color": "black",
+    "luminance": 0.72261
+  },
+  "3818": {
+    "Hex": "#115A3B",
+    "Name": "Emerald Green Ultra Very Dark",
+    "RGB": [
+      17,
+      90,
+      59
+    ],
+    "Symbol": "↲",
+    "Symbol_letter": "qc",
+    "Symbol_hex_code": "0x21B2",
+    "bobbin_color": "white",
+    "luminance": 0.2833
+  },
+  "3819": {
+    "Hex": "#E0E868",
+    "Name": "Moss Green Light",
+    "RGB": [
+      224,
+      232,
+      104
+    ],
+    "Symbol": "⍅",
+    "Symbol_letter": "3i",
+    "Symbol_hex_code": "0x2345",
+    "bobbin_color": "black",
+    "luminance": 0.86689
+  },
+  "3820": {
+    "Hex": "#DFB65F",
+    "Name": "Straw Dark",
+    "RGB": [
+      223,
+      182,
+      95
+    ],
+    "Symbol": "↳",
+    "Symbol_letter": "jx",
+    "Symbol_hex_code": "0x21B3",
+    "bobbin_color": "black",
+    "luminance": 0.72328
+  },
+  "3821": {
+    "Hex": "#F3CE75",
+    "Name": "Straw",
+    "RGB": [
+      243,
+      206,
+      117
+    ],
+    "Symbol": "⌞",
+    "Symbol_letter": "fn",
+    "Symbol_hex_code": "0x231E",
+    "bobbin_color": "black",
+    "luminance": 0.81349
+  },
+  "3822": {
+    "Hex": "#F6DC98",
+    "Name": "Straw Light",
+    "RGB": [
+      246,
+      220,
+      152
+    ],
+    "Symbol": "⇘",
+    "Symbol_letter": "1b",
+    "Symbol_hex_code": "0x21D8",
+    "bobbin_color": "black",
+    "luminance": 0.86517
+  },
+  "3823": {
+    "Hex": "#FFFDE3",
+    "Name": "Yellow Ultra Pale",
+    "RGB": [
+      255,
+      253,
+      227
+    ],
+    "Symbol": "⍸",
+    "Symbol_letter": "hv",
+    "Symbol_hex_code": "0x2378",
+    "bobbin_color": "black",
+    "luminance": 0.98646
+  },
+  "3824": {
+    "Hex": "#FECDC2",
+    "Name": "Apricot Light",
+    "RGB": [
+      254,
+      205,
+      194
+    ],
+    "Symbol": "◇",
+    "Symbol_letter": "1o",
+    "Symbol_hex_code": "0x25C7",
+    "bobbin_color": "black",
+    "luminance": 0.84166
+  },
+  "3825": {
+    "Hex": "#FDBD96",
+    "Name": "Pumpkin Pale",
+    "RGB": [
+      253,
+      189,
+      150
+    ],
+    "Symbol": "╷",
+    "Symbol_letter": "20",
+    "Symbol_hex_code": "0x2577",
+    "bobbin_color": "black",
+    "luminance": 0.78349
+  },
+  "3826": {
+    "Hex": "#AD7239",
+    "Name": "Golden Brown",
+    "RGB": [
+      173,
+      114,
+      57
+    ],
+    "Symbol": "⌬",
+    "Symbol_letter": "in",
+    "Symbol_hex_code": "0x232C",
+    "bobbin_color": "white",
+    "luminance": 0.48011
+  },
+  "3827": {
+    "Hex": "#F7BB77",
+    "Name": "Golden Brown Pale",
+    "RGB": [
+      247,
+      187,
+      119
+    ],
+    "Symbol": "⇈",
+    "Symbol_letter": "sz",
+    "Symbol_hex_code": "0x21C8",
+    "bobbin_color": "black",
+    "luminance": 0.7641
+  },
+  "3828": {
+    "Hex": "#B78B61",
+    "Name": "Hazelnut Brown",
+    "RGB": [
+      183,
+      139,
+      97
+    ],
+    "Symbol": "⍊",
+    "Symbol_letter": "sc",
+    "Symbol_hex_code": "0x234A",
+    "bobbin_color": "black",
+    "luminance": 0.56989
+  },
+  "3829": {
+    "Hex": "#A98204",
+    "Name": "Old Gold Vy Dark",
+    "RGB": [
+      169,
+      130,
+      4
+    ],
+    "Symbol": "┏",
+    "Symbol_letter": "ed",
+    "Symbol_hex_code": "0x250F",
+    "bobbin_color": "black",
+    "luminance": 0.50664
+  },
+  "3830": {
+    "Hex": "#BC5544",
+    "Name": "Terra Cotta",
+    "RGB": [
+      185,
+      85,
+      68
+    ],
+    "Symbol": "⌶",
+    "Symbol_letter": "oc",
+    "Symbol_hex_code": "0x2336",
+    "bobbin_color": "white",
+    "luminance": 0.41189
+  },
+  "3831": {
+    "Hex": "#B32F48",
+    "Name": "Raspberry Dark",
+    "RGB": [
+      179,
+      47,
+      72
+    ],
+    "Symbol": "◭",
+    "Symbol_letter": "ub",
+    "Symbol_hex_code": "0x25ED",
+    "bobbin_color": "white",
+    "luminance": 0.30144
+  },
+  "3832": {
+    "Hex": "#DB556E",
+    "Name": "Raspberry Medium",
+    "RGB": [
+      219,
+      85,
+      110
+    ],
+    "Symbol": "⇒",
+    "Symbol_letter": "33",
+    "Symbol_hex_code": "0x21D2",
+    "bobbin_color": "white",
+    "luminance": 0.45213
+  },
+  "3833": {
+    "Hex": "#EA8699",
+    "Name": "Raspberry Light",
+    "RGB": [
+      234,
+      134,
+      153
+    ],
+    "Symbol": "◸",
+    "Symbol_letter": "yj",
+    "Symbol_hex_code": "0x25F8",
+    "bobbin_color": "black",
+    "luminance": 0.61424
+  },
+  "3834": {
+    "Hex": "#72375D",
+    "Name": "Grape Dark",
+    "RGB": [
+      114,
+      55,
+      93
+    ],
+    "Symbol": "⇎",
+    "Symbol_letter": "7h",
+    "Symbol_hex_code": "0x21CE",
+    "bobbin_color": "white",
+    "luminance": 0.27564
+  },
+  "3835": {
+    "Hex": "#946083",
+    "Name": "Grape Medium",
+    "RGB": [
+      148,
+      96,
+      131
+    ],
+    "Symbol": "⍡",
+    "Symbol_letter": "xc",
+    "Symbol_hex_code": "0x2361",
+    "bobbin_color": "white",
+    "luminance": 0.42973
+  },
+  "3836": {
+    "Hex": "#BA91AA",
+    "Name": "Grape Light",
+    "RGB": [
+      186,
+      145,
+      170
+    ],
+    "Symbol": "⍇",
+    "Symbol_letter": "tb",
+    "Symbol_hex_code": "0x2347",
+    "bobbin_color": "black",
+    "luminance": 0.60989
+  },
+  "3837": {
+    "Hex": "#6C3A6E",
+    "Name": "Lavender Ultra Dark",
+    "RGB": [
+      108,
+      58,
+      110
+    ],
+    "Symbol": "╘",
+    "Symbol_letter": "of",
+    "Symbol_hex_code": "0x2558",
+    "bobbin_color": "white",
+    "luminance": 0.28386
+  },
+  "3838": {
+    "Hex": "#5C7294",
+    "Name": "Lavender Blue Dark",
+    "RGB": [
+      92,
+      114,
+      148
+    ],
+    "Symbol": "┩",
+    "Symbol_letter": "pn",
+    "Symbol_hex_code": "0x2529",
+    "bobbin_color": "white",
+    "luminance": 0.43834
+  },
+  "3839": {
+    "Hex": "#7B8EAB",
+    "Name": "Lavender Blue Medium",
+    "RGB": [
+      123,
+      142,
+      171
+    ],
+    "Symbol": "⍫",
+    "Symbol_letter": "nm",
+    "Symbol_hex_code": "0x236B",
+    "bobbin_color": "black",
+    "luminance": 0.54923
+  },
+  "3840": {
+    "Hex": "#B0C0DA",
+    "Name": "Lavender Blue Light",
+    "RGB": [
+      176,
+      192,
+      218
+    ],
+    "Symbol": "⌢",
+    "Symbol_letter": "yg",
+    "Symbol_hex_code": "0x2322",
+    "bobbin_color": "black",
+    "luminance": 0.74696
+  },
+  "3841": {
+    "Hex": "#CDDFED",
+    "Name": "Baby Blue Pale",
+    "RGB": [
+      205,
+      223,
+      237
+    ],
+    "Symbol": "⍗",
+    "Symbol_letter": "15",
+    "Symbol_hex_code": "0x2357",
+    "bobbin_color": "black",
+    "luminance": 0.86347
+  },
+  "3842": {
+    "Hex": "#32667C",
+    "Name": "Wedgewood Very Dark",
+    "RGB": [
+      50,
+      102,
+      124
+    ],
+    "Symbol": "◅",
+    "Symbol_letter": "zv",
+    "Symbol_hex_code": "0x25C5",
+    "bobbin_color": "white",
+    "luminance": 0.36288
+  },
+  "3843": {
+    "Hex": "#14AAD0",
+    "Name": "Electric Blue",
+    "RGB": [
+      20,
+      170,
+      208
+    ],
+    "Symbol": "⌄",
+    "Symbol_letter": "7t",
+    "Symbol_hex_code": "0x2304",
+    "bobbin_color": "black",
+    "luminance": 0.55237
+  },
+  "3844": {
+    "Hex": "#12AEBA",
+    "Name": "Turquoise Bright Dark",
+    "RGB": [
+      18,
+      174,
+      186
+    ],
+    "Symbol": "⎝",
+    "Symbol_letter": "ox",
+    "Symbol_hex_code": "0x239D",
+    "bobbin_color": "black",
+    "luminance": 0.55569
+  },
+  "3845": {
+    "Hex": "#04C4CA",
+    "Name": "Turquoise Bright Medium",
+    "RGB": [
+      4,
+      196,
+      202
+    ],
+    "Symbol": "⍌",
+    "Symbol_letter": "5t",
+    "Symbol_hex_code": "0x234C",
+    "bobbin_color": "black",
+    "luminance": 0.61025
+  },
+  "3846": {
+    "Hex": "#06E3E6",
+    "Name": "Turquoise Bright Light",
+    "RGB": [
+      6,
+      227,
+      230
+    ],
+    "Symbol": "♔",
+    "Symbol_letter": "58",
+    "Symbol_hex_code": "0x2654",
+    "bobbin_color": "black",
+    "luminance": 0.70679
+  },
+  "3847": {
+    "Hex": "#347D75",
+    "Name": "Teal Green Dark",
+    "RGB": [
+      52,
+      125,
+      117
+    ],
+    "Symbol": "⍰",
+    "Symbol_letter": "tp",
+    "Symbol_hex_code": "0x2370",
+    "bobbin_color": "white",
+    "luminance": 0.42707
+  },
+  "3848": {
+    "Hex": "#419392",
+    "Name": "Teal Green Medium",
+    "RGB": [
+      85,
+      147,
+      146
+    ],
+    "Symbol": "▪",
+    "Symbol_letter": "38",
+    "Symbol_hex_code": "0x25AA",
+    "bobbin_color": "black",
+    "luminance": 0.5245
+  },
+  "3849": {
+    "Hex": "#52B3AE",
+    "Name": "Teal Green Light",
+    "RGB": [
+      82,
+      179,
+      164
+    ],
+    "Symbol": "⎞",
+    "Symbol_letter": "oa",
+    "Symbol_hex_code": "0x239E",
+    "bobbin_color": "black",
+    "luminance": 0.61684
+  },
+  "3850": {
+    "Hex": "#378477",
+    "Name": "Green Bright Dark",
+    "RGB": [
+      55,
+      132,
+      119
+    ],
+    "Symbol": "↨",
+    "Symbol_letter": "8b",
+    "Symbol_hex_code": "0x21A8",
+    "bobbin_color": "white",
+    "luminance": 0.44977
+  },
+  "3851": {
+    "Hex": "#49B3A1",
+    "Name": "Green Bright Light",
+    "RGB": [
+      73,
+      179,
+      161
+    ],
+    "Symbol": "⎡",
+    "Symbol_letter": "up",
+    "Symbol_hex_code": "0x23A1",
+    "bobbin_color": "black",
+    "luminance": 0.60849
+  },
+  "3852": {
+    "Hex": "#CD9D37",
+    "Name": "Straw Very Dark",
+    "RGB": [
+      205,
+      157,
+      55
+    ],
+    "Symbol": "⍍",
+    "Symbol_letter": "qv",
+    "Symbol_hex_code": "0x234D",
+    "bobbin_color": "black",
+    "luminance": 0.62683
+  },
+  "3853": {
+    "Hex": "#F29746",
+    "Name": "Autumn Gold Dark",
+    "RGB": [
+      242,
+      151,
+      70
+    ],
+    "Symbol": "◈",
+    "Symbol_letter": "5q",
+    "Symbol_hex_code": "0x25C8",
+    "bobbin_color": "black",
+    "luminance": 0.64509
+  },
+  "3854": {
+    "Hex": "#F2AF68",
+    "Name": "Autumn Gold Medium",
+    "RGB": [
+      242,
+      175,
+      104
+    ],
+    "Symbol": "⌵",
+    "Symbol_letter": "ia",
+    "Symbol_hex_code": "0x2335",
+    "bobbin_color": "black",
+    "luminance": 0.72203
+  },
+  "3855": {
+    "Hex": "#FAD396",
+    "Name": "Autumn Gold Light",
+    "RGB": [
+      250,
+      211,
+      150
+    ],
+    "Symbol": "╖",
+    "Symbol_letter": "2q",
+    "Symbol_hex_code": "0x2556",
+    "bobbin_color": "black",
+    "luminance": 0.84269
+  },
+  "3856": {
+    "Hex": "#FFD3B5",
+    "Name": "Mahogany Ultra Very Light",
+    "RGB": [
+      255,
+      211,
+      181
+    ],
+    "Symbol": "〉",
+    "Symbol_letter": "18",
+    "Symbol_hex_code": "0x232A",
+    "bobbin_color": "black",
+    "luminance": 0.85564
+  },
+  "3857": {
+    "Hex": "#68251A",
+    "Name": "Rosewood Dark",
+    "RGB": [
+      104,
+      37,
+      26
+    ],
+    "Symbol": "↩",
+    "Symbol_letter": "tc",
+    "Symbol_hex_code": "0x21A9",
+    "bobbin_color": "white",
+    "luminance": 0.19784
+  },
+  "3858": {
+    "Hex": "#964A3F",
+    "Name": "Rosewood Medium",
+    "RGB": [
+      150,
+      74,
+      63
+    ],
+    "Symbol": "⍐",
+    "Symbol_letter": "od",
+    "Symbol_hex_code": "0x2350",
+    "bobbin_color": "white",
+    "luminance": 0.35044
+  },
+  "3859": {
+    "Hex": "#BA8B7C",
+    "Name": "Rosewood Light",
+    "RGB": [
+      186,
+      139,
+      124
+    ],
+    "Symbol": "┟",
+    "Symbol_letter": "fm",
+    "Symbol_hex_code": "0x251F",
+    "bobbin_color": "black",
+    "luminance": 0.58004
+  },
+  "3860": {
+    "Hex": "#7D5D57",
+    "Name": "Cocoa",
+    "RGB": [
+      125,
+      93,
+      87
+    ],
+    "Symbol": "╓",
+    "Symbol_letter": "dd",
+    "Symbol_hex_code": "0x2553",
+    "bobbin_color": "white",
+    "luminance": 0.38969
+  },
+  "3861": {
+    "Hex": "#A68881",
+    "Name": "Cocoa Light",
+    "RGB": [
+      166,
+      136,
+      129
+    ],
+    "Symbol": "┢",
+    "Symbol_letter": "4r",
+    "Symbol_hex_code": "0x2522",
+    "bobbin_color": "black",
+    "luminance": 0.55636
+  },
+  "3862": {
+    "Hex": "#8A6E4E",
+    "Name": "Mocha Beige Dark",
+    "RGB": [
+      138,
+      110,
+      78
+    ],
+    "Symbol": "⇠",
+    "Symbol_letter": "wl",
+    "Symbol_hex_code": "0x21E0",
+    "bobbin_color": "white",
+    "luminance": 0.44566
+  },
+  "3863": {
+    "Hex": "#A4835C",
+    "Name": "Mocha Beige Medium",
+    "RGB": [
+      164,
+      131,
+      92
+    ],
+    "Symbol": "⍠",
+    "Symbol_letter": "we",
+    "Symbol_hex_code": "0x2360",
+    "bobbin_color": "black",
+    "luminance": 0.5302
+  },
+  "3864": {
+    "Hex": "#CBB69C",
+    "Name": "Mocha Beige Light",
+    "RGB": [
+      203,
+      182,
+      156
+    ],
+    "Symbol": "⎆",
+    "Symbol_letter": "em",
+    "Symbol_hex_code": "0x2386",
+    "bobbin_color": "black",
+    "luminance": 0.72387
+  },
+  "3865": {
+    "Hex": "#F9F7F1",
+    "Name": "Winter White",
+    "RGB": [
+      249,
+      247,
+      241
+    ],
+    "Symbol": "⎏",
+    "Symbol_letter": "3w",
+    "Symbol_hex_code": "0x238F",
+    "bobbin_color": "black",
+    "luminance": 0.9686
+  },
+  "3866": {
+    "Hex": "#FAF6F0",
+    "Name": "Mocha Brown Ultra Very Light",
+    "RGB": [
+      250,
+      246,
+      240
+    ],
+    "Symbol": "◊",
+    "Symbol_letter": "5l",
+    "Symbol_hex_code": "0x25CA",
+    "bobbin_color": "black",
+    "luminance": 0.96634
+  },
+  "400": {
+    "Hex": "#8F430F",
+    "Name": "Mahogany Dark",
+    "RGB": [
+      143,
+      67,
+      15
+    ],
+    "Symbol": "◀",
+    "Symbol_letter": "ej",
+    "Symbol_hex_code": "0x25C0",
+    "bobbin_color": "white",
+    "luminance": 0.31139
+  },
+  "402": {
+    "Hex": "#F7A777",
+    "Name": "Mahogany Very Light",
+    "RGB": [
+      247,
+      167,
+      119
+    ],
+    "Symbol": "▩",
+    "Symbol_letter": "8q",
+    "Symbol_hex_code": "0x25A9",
+    "bobbin_color": "black",
+    "luminance": 0.70801
+  },
+  "407": {
+    "Hex": "#BB8161",
+    "Name": "Desert Sand Medium",
+    "RGB": [
+      187,
+      129,
+      97
+    ],
+    "Symbol": "◬",
+    "Symbol_letter": "7p",
+    "Symbol_hex_code": "0x25EC",
+    "bobbin_color": "black",
+    "luminance": 0.54518
+  },
+  "413": {
+    "Hex": "#565656",
+    "Name": "Pewter Gray Dark",
+    "RGB": [
+      86,
+      86,
+      86
+    ],
+    "Symbol": "⍵",
+    "Symbol_letter": "6h",
+    "Symbol_hex_code": "0x2375",
+    "bobbin_color": "white",
+    "luminance": 0.33725
+  },
+  "414": {
+    "Hex": "#8C8C8C",
+    "Name": "Steel Gray Dark",
+    "RGB": [
+      140,
+      140,
+      140
+    ],
+    "Symbol": "┲",
+    "Symbol_letter": "bm",
+    "Symbol_hex_code": "0x2532",
+    "bobbin_color": "black",
+    "luminance": 0.54902
+  },
+  "415": {
+    "Hex": "#D3D3D6",
+    "Name": "Pearl Gray",
+    "RGB": [
+      211,
+      211,
+      214
+    ],
+    "Symbol": "↤",
+    "Symbol_letter": "qp",
+    "Symbol_hex_code": "0x21A4",
+    "bobbin_color": "black",
+    "luminance": 0.8283
+  },
+  "420": {
+    "Hex": "#A07042",
+    "Name": "Hazelnut Brown Dark",
+    "RGB": [
+      160,
+      112,
+      66
+    ],
+    "Symbol": "▦",
+    "Symbol_letter": "6z",
+    "Symbol_hex_code": "0x25A6",
+    "bobbin_color": "white",
+    "luminance": 0.46621
+  },
+  "422": {
+    "Hex": "#C69F7B",
+    "Name": "Hazelnut Brown Light",
+    "RGB": [
+      198,
+      159,
+      123
+    ],
+    "Symbol": "▭",
+    "Symbol_letter": "5w",
+    "Symbol_hex_code": "0x25AD",
+    "bobbin_color": "black",
+    "luminance": 0.64585
+  },
+  "433": {
+    "Hex": "#7A451F",
+    "Name": "Brown Medium",
+    "RGB": [
+      122,
+      69,
+      31
+    ],
+    "Symbol": "⌺",
+    "Symbol_letter": "fj",
+    "Symbol_hex_code": "0x233A",
+    "bobbin_color": "white",
+    "luminance": 0.30402
+  },
+  "434": {
+    "Hex": "#985E33",
+    "Name": "Brown Light",
+    "RGB": [
+      152,
+      94,
+      51
+    ],
+    "Symbol": "↫",
+    "Symbol_letter": "uc",
+    "Symbol_hex_code": "0x21AB",
+    "bobbin_color": "white",
+    "luminance": 0.40481
+  },
+  "435": {
+    "Hex": "#B87748",
+    "Name": "Brown Very Light",
+    "RGB": [
+      184,
+      119,
+      72
+    ],
+    "Symbol": "┷",
+    "Symbol_letter": "48",
+    "Symbol_hex_code": "0x2537",
+    "bobbin_color": "black",
+    "luminance": 0.50755
+  },
+  "436": {
+    "Hex": "#CB9051",
+    "Name": "Tan",
+    "RGB": [
+      203,
+      144,
+      81
+    ],
+    "Symbol": "┤",
+    "Symbol_letter": "8h",
+    "Symbol_hex_code": "0x2524",
+    "bobbin_color": "black",
+    "luminance": 0.59606
+  },
+  "437": {
+    "Hex": "#E4BB8E",
+    "Name": "Tan Light",
+    "RGB": [
+      228,
+      187,
+      142
+    ],
+    "Symbol": "↺",
+    "Symbol_letter": "47",
+    "Symbol_hex_code": "0x21BA",
+    "bobbin_color": "black",
+    "luminance": 0.75477
+  },
+  "444": {
+    "Hex": "#FFD600",
+    "Name": "Lemon Dark",
+    "RGB": [
+      255,
+      214,
+      0
+    ],
+    "Symbol": "⇏",
+    "Symbol_letter": "rn",
+    "Symbol_hex_code": "0x21CF",
+    "bobbin_color": "black",
+    "luminance": 0.81281
+  },
+  "445": {
+    "Hex": "#FFFB8B",
+    "Name": "Lemon Light",
+    "RGB": [
+      255,
+      251,
+      139
+    ],
+    "Symbol": "⌓",
+    "Symbol_letter": "0b",
+    "Symbol_hex_code": "0x2313",
+    "bobbin_color": "black",
+    "luminance": 0.95594
+  },
+  "451": {
+    "Hex": "#917B73",
+    "Name": "Shell Gray Dark",
+    "RGB": [
+      145,
+      123,
+      115
+    ],
+    "Symbol": "◉",
+    "Symbol_letter": "9l",
+    "Symbol_hex_code": "0x25C9",
+    "bobbin_color": "white",
+    "luminance": 0.49843
+  },
+  "452": {
+    "Hex": "#C0B3AE",
+    "Name": "Shell Gray Medium",
+    "RGB": [
+      192,
+      179,
+      174
+    ],
+    "Symbol": "⇲",
+    "Symbol_letter": "dk",
+    "Symbol_hex_code": "0x21F2",
+    "bobbin_color": "black",
+    "luminance": 0.71138
+  },
+  "453": {
+    "Hex": "#D7CECB",
+    "Name": "Shell Gray Light",
+    "RGB": [
+      215,
+      206,
+      203
+    ],
+    "Symbol": "⍏",
+    "Symbol_letter": "99",
+    "Symbol_hex_code": "0x234F",
+    "bobbin_color": "black",
+    "luminance": 0.8145
+  },
+  "469": {
+    "Hex": "#72843C",
+    "Name": "Avocado Green",
+    "RGB": [
+      114,
+      132,
+      60
+    ],
+    "Symbol": "┉",
+    "Symbol_letter": "2v",
+    "Symbol_hex_code": "0x2509",
+    "bobbin_color": "white",
+    "luminance": 0.48225
+  },
+  "470": {
+    "Hex": "#94AB4F",
+    "Name": "Avocado Grn Light",
+    "RGB": [
+      148,
+      171,
+      79
+    ],
+    "Symbol": "┣",
+    "Symbol_letter": "4z",
+    "Symbol_hex_code": "0x2523",
+    "bobbin_color": "black",
+    "luminance": 0.62536
+  },
+  "471": {
+    "Hex": "#AEBF79",
+    "Name": "Avocado Grn Very Light",
+    "RGB": [
+      174,
+      191,
+      121
+    ],
+    "Symbol": "⇻",
+    "Symbol_letter": "5j",
+    "Symbol_hex_code": "0x21FB",
+    "bobbin_color": "black",
+    "luminance": 0.71503
+  },
+  "472": {
+    "Hex": "#D8E498",
+    "Name": "Avocado Green Ultra Light",
+    "RGB": [
+      216,
+      228,
+      152
+    ],
+    "Symbol": "⇓",
+    "Symbol_letter": "3b",
+    "Symbol_hex_code": "0x21D3",
+    "bobbin_color": "black",
+    "luminance": 0.86259
+  },
+  "498": {
+    "Hex": "#A7132B",
+    "Name": "Red Dark",
+    "RGB": [
+      167,
+      19,
+      43
+    ],
+    "Symbol": "◑",
+    "Symbol_letter": "yx",
+    "Symbol_hex_code": "0x25D1",
+    "bobbin_color": "white",
+    "luminance": 0.2047
+  },
+  "500": {
+    "Hex": "#044D33",
+    "Name": "Blue Green Very Dark",
+    "RGB": [
+      4,
+      77,
+      51
+    ],
+    "Symbol": "⇼",
+    "Symbol_letter": "9p",
+    "Symbol_hex_code": "0x21FC",
+    "bobbin_color": "white",
+    "luminance": 0.23374
+  },
+  "501": {
+    "Hex": "#396F52",
+    "Name": "Blue Green Dark",
+    "RGB": [
+      57,
+      111,
+      82
+    ],
+    "Symbol": "◼",
+    "Symbol_letter": "is",
+    "Symbol_hex_code": "0x25FC",
+    "bobbin_color": "white",
+    "luminance": 0.38206
+  },
+  "502": {
+    "Hex": "#5B9071",
+    "Name": "Blue Green",
+    "RGB": [
+      91,
+      144,
+      113
+    ],
+    "Symbol": "┶",
+    "Symbol_letter": "kb",
+    "Symbol_hex_code": "0x2536",
+    "bobbin_color": "black",
+    "luminance": 0.51174
+  },
+  "503": {
+    "Hex": "#7BAC94",
+    "Name": "Blue Green Medium",
+    "RGB": [
+      123,
+      172,
+      148
+    ],
+    "Symbol": "◽",
+    "Symbol_letter": "56",
+    "Symbol_hex_code": "0x25FD",
+    "bobbin_color": "black",
+    "luminance": 0.62686
+  },
+  "504": {
+    "Hex": "#C4DECC",
+    "Name": "Blue Green Very Light",
+    "RGB": [
+      196,
+      222,
+      204
+    ],
+    "Symbol": "⇢",
+    "Symbol_letter": "3x",
+    "Symbol_hex_code": "0x21E2",
+    "bobbin_color": "black",
+    "luminance": 0.84381
+  },
+  "505": {
+    "Hex": "#338362",
+    "Name": "Jade Green",
+    "RGB": [
+      51,
+      131,
+      98
+    ],
+    "Symbol": "◓",
+    "Symbol_letter": "yn",
+    "Symbol_hex_code": "0x25D3",
+    "bobbin_color": "white",
+    "luminance": 0.43768
+  },
+  "517": {
+    "Hex": "#3B768F",
+    "Name": "Wedgewood Dark",
+    "RGB": [
+      59,
+      118,
+      143
+    ],
+    "Symbol": "◮",
+    "Symbol_letter": "6t",
+    "Symbol_hex_code": "0x25EE",
+    "bobbin_color": "white",
+    "luminance": 0.42063
+  },
+  "518": {
+    "Hex": "#4F93A7",
+    "Name": "Wedgewood Light",
+    "RGB": [
+      79,
+      147,
+      167
+    ],
+    "Symbol": "⌗",
+    "Symbol_letter": "1e",
+    "Symbol_hex_code": "0x2317",
+    "bobbin_color": "black",
+    "luminance": 0.52544
+  },
+  "519": {
+    "Hex": "#7EB1C8",
+    "Name": "Sky Blue",
+    "RGB": [
+      126,
+      177,
+      200
+    ],
+    "Symbol": "━",
+    "Symbol_letter": "et",
+    "Symbol_hex_code": "0x2501",
+    "bobbin_color": "black",
+    "luminance": 0.65811
+  },
+  "520": {
+    "Hex": "#666D4F",
+    "Name": "Fern Green Dark",
+    "RGB": [
+      102,
+      109,
+      79
+    ],
+    "Symbol": "⌕",
+    "Symbol_letter": "vv",
+    "Symbol_hex_code": "0x2315",
+    "bobbin_color": "white",
+    "luminance": 0.41312
+  },
+  "522": {
+    "Hex": "#969E7E",
+    "Name": "Fern Green",
+    "RGB": [
+      150,
+      158,
+      126
+    ],
+    "Symbol": "⎃",
+    "Symbol_letter": "4f",
+    "Symbol_hex_code": "0x2383",
+    "bobbin_color": "black",
+    "luminance": 0.60388
+  },
+  "523": {
+    "Hex": "#ABB197",
+    "Name": "Fern Green Light",
+    "RGB": [
+      171,
+      177,
+      151
+    ],
+    "Symbol": "◂",
+    "Symbol_letter": "9z",
+    "Symbol_hex_code": "0x25C2",
+    "bobbin_color": "black",
+    "luminance": 0.68175
+  },
+  "524": {
+    "Hex": "#C4CDAC",
+    "Name": "Fern Green Very Light",
+    "RGB": [
+      196,
+      205,
+      172
+    ],
+    "Symbol": "┡",
+    "Symbol_letter": "rs",
+    "Symbol_hex_code": "0x2521",
+    "bobbin_color": "black",
+    "luminance": 0.78707
+  },
+  "535": {
+    "Hex": "#636458",
+    "Name": "Ash Gray Very Light",
+    "RGB": [
+      99,
+      100,
+      88
+    ],
+    "Symbol": "╜",
+    "Symbol_letter": "th",
+    "Symbol_hex_code": "0x255C",
+    "bobbin_color": "white",
+    "luminance": 0.38793
+  },
+  "543": {
+    "Hex": "#F2E3CE",
+    "Name": "Beige Brown Ultra Very Light",
+    "RGB": [
+      242,
+      227,
+      206
+    ],
+    "Symbol": "┚",
+    "Symbol_letter": "tg",
+    "Symbol_hex_code": "0x251A",
+    "bobbin_color": "black",
+    "luminance": 0.89676
+  },
+  "550": {
+    "Hex": "#5C184E",
+    "Name": "Violet Very Dark",
+    "RGB": [
+      92,
+      24,
+      78
+    ],
+    "Symbol": "◳",
+    "Symbol_letter": "fx",
+    "Symbol_hex_code": "0x25F3",
+    "bobbin_color": "white",
+    "luminance": 0.1661
+  },
+  "552": {
+    "Hex": "#803A6B",
+    "Name": "Violet Medium",
+    "RGB": [
+      128,
+      58,
+      107
+    ],
+    "Symbol": "╂",
+    "Symbol_letter": "90",
+    "Symbol_hex_code": "0x2542",
+    "bobbin_color": "white",
+    "luminance": 0.29969
+  },
+  "553": {
+    "Hex": "#A3638B",
+    "Name": "Violet",
+    "RGB": [
+      163,
+      99,
+      139
+    ],
+    "Symbol": "⌽",
+    "Symbol_letter": "7y",
+    "Symbol_hex_code": "0x233D",
+    "bobbin_color": "white",
+    "luminance": 0.45292
+  },
+  "554": {
+    "Hex": "#DBB3CB",
+    "Name": "Violet Light",
+    "RGB": [
+      219,
+      179,
+      203
+    ],
+    "Symbol": "╱",
+    "Symbol_letter": "2y",
+    "Symbol_hex_code": "0x2571",
+    "bobbin_color": "black",
+    "luminance": 0.74211
+  },
+  "561": {
+    "Hex": "#2C6A45",
+    "Name": "Celadon Green VD",
+    "RGB": [
+      44,
+      106,
+      69
+    ],
+    "Symbol": "◤",
+    "Symbol_letter": "ps",
+    "Symbol_hex_code": "0x25E4",
+    "bobbin_color": "white",
+    "luminance": 0.35352
+  },
+  "562": {
+    "Hex": "#53976A",
+    "Name": "Jade Medium",
+    "RGB": [
+      83,
+      151,
+      106
+    ],
+    "Symbol": "╋",
+    "Symbol_letter": "ex",
+    "Symbol_hex_code": "0x254B",
+    "bobbin_color": "black",
+    "luminance": 0.52272
+  },
+  "563": {
+    "Hex": "#8FC098",
+    "Name": "Jade Light",
+    "RGB": [
+      143,
+      192,
+      152
+    ],
+    "Symbol": "⇔",
+    "Symbol_letter": "69",
+    "Symbol_hex_code": "0x21D4",
+    "bobbin_color": "black",
+    "luminance": 0.70076
+  },
+  "564": {
+    "Hex": "#A7CDAF",
+    "Name": "Jade Very Light",
+    "RGB": [
+      167,
+      205,
+      175
+    ],
+    "Symbol": "◺",
+    "Symbol_letter": "3y",
+    "Symbol_hex_code": "0x25FA",
+    "bobbin_color": "black",
+    "luminance": 0.76375
+  },
+  "580": {
+    "Hex": "#888D33",
+    "Name": "Moss Green Dark",
+    "RGB": [
+      136,
+      141,
+      51
+    ],
+    "Symbol": "⌮",
+    "Symbol_letter": "wv",
+    "Symbol_hex_code": "0x232E",
+    "bobbin_color": "black",
+    "luminance": 0.52329
+  },
+  "581": {
+    "Hex": "#A7AE38",
+    "Name": "Moss Green",
+    "RGB": [
+      167,
+      174,
+      56
+    ],
+    "Symbol": "╝",
+    "Symbol_letter": "hh",
+    "Symbol_hex_code": "0x255D",
+    "bobbin_color": "black",
+    "luminance": 0.64311
+  },
+  "597": {
+    "Hex": "#5BA3B3",
+    "Name": "Turquoise",
+    "RGB": [
+      91,
+      163,
+      179
+    ],
+    "Symbol": "┆",
+    "Symbol_letter": "2n",
+    "Symbol_hex_code": "0x2506",
+    "bobbin_color": "black",
+    "luminance": 0.58372
+  },
+  "598": {
+    "Hex": "#90C3CC",
+    "Name": "Turquoise Light",
+    "RGB": [
+      144,
+      195,
+      204
+    ],
+    "Symbol": "╁",
+    "Symbol_letter": "7o",
+    "Symbol_hex_code": "0x2541",
+    "bobbin_color": "black",
+    "luminance": 0.72473
+  },
+  "600": {
+    "Hex": "#CD2F63",
+    "Name": "Cranberry Very Dark",
+    "RGB": [
+      205,
+      47,
+      99
+    ],
+    "Symbol": "╟",
+    "Symbol_letter": "yo",
+    "Symbol_hex_code": "0x255F",
+    "bobbin_color": "white",
+    "luminance": 0.33077
+  },
+  "601": {
+    "Hex": "#D1286A",
+    "Name": "Cranberry Dark",
+    "RGB": [
+      209,
+      40,
+      106
+    ],
+    "Symbol": "▨",
+    "Symbol_letter": "yd",
+    "Symbol_hex_code": "0x25A8",
+    "bobbin_color": "white",
+    "luminance": 0.31645
+  },
+  "602": {
+    "Hex": "#E24874",
+    "Name": "Cranberry Medium",
+    "RGB": [
+      226,
+      72,
+      116
+    ],
+    "Symbol": "⎔",
+    "Symbol_letter": "wk",
+    "Symbol_hex_code": "0x2394",
+    "bobbin_color": "white",
+    "luminance": 0.4232
+  },
+  "603": {
+    "Hex": "#FFA4BE",
+    "Name": "Cranberry",
+    "RGB": [
+      255,
+      164,
+      190
+    ],
+    "Symbol": "⇁",
+    "Symbol_letter": "eu",
+    "Symbol_hex_code": "0x21C1",
+    "bobbin_color": "black",
+    "luminance": 0.72637
+  },
+  "604": {
+    "Hex": "#FFB0BE",
+    "Name": "Cranberry Light",
+    "RGB": [
+      255,
+      176,
+      190
+    ],
+    "Symbol": "◚",
+    "Symbol_letter": "0i",
+    "Symbol_hex_code": "0x25DA",
+    "bobbin_color": "black",
+    "luminance": 0.76002
+  },
+  "605": {
+    "Hex": "#FFC0CD",
+    "Name": "Cranberry Very Light",
+    "RGB": [
+      255,
+      192,
+      205
+    ],
+    "Symbol": "⍣",
+    "Symbol_letter": "6l",
+    "Symbol_hex_code": "0x2363",
+    "bobbin_color": "black",
+    "luminance": 0.80915
+  },
+  "606": {
+    "Hex": "#FA3203",
+    "Name": "Orange Red Bright",
+    "RGB": [
+      250,
+      50,
+      3
+    ],
+    "Symbol": "⎋",
+    "Symbol_letter": "8k",
+    "Symbol_hex_code": "0x238B",
+    "bobbin_color": "white",
+    "luminance": 0.34952
+  },
+  "608": {
+    "Hex": "#FD5D35",
+    "Name": "Burnt Orange Bright",
+    "RGB": [
+      253,
+      93,
+      53
+    ],
+    "Symbol": "⌨",
+    "Symbol_letter": "eb",
+    "Symbol_hex_code": "0x2328",
+    "bobbin_color": "white",
+    "luminance": 0.48678
+  },
+  "610": {
+    "Hex": "#796047",
+    "Name": "Drab Brown Dark",
+    "RGB": [
+      121,
+      96,
+      71
+    ],
+    "Symbol": "┿",
+    "Symbol_letter": "0m",
+    "Symbol_hex_code": "0x253F",
+    "bobbin_color": "white",
+    "luminance": 0.39024
+  },
+  "611": {
+    "Hex": "#967656",
+    "Name": "Drab Brown",
+    "RGB": [
+      150,
+      118,
+      86
+    ],
+    "Symbol": "◠",
+    "Symbol_letter": "wo",
+    "Symbol_hex_code": "0x25E0",
+    "bobbin_color": "white",
+    "luminance": 0.48036
+  },
+  "612": {
+    "Hex": "#BC9A78",
+    "Name": "Drab Brown Light",
+    "RGB": [
+      188,
+      154,
+      120
+    ],
+    "Symbol": "↾",
+    "Symbol_letter": "5f",
+    "Symbol_hex_code": "0x21BE",
+    "bobbin_color": "black",
+    "luminance": 0.62264
+  },
+  "613": {
+    "Hex": "#DCC4AA",
+    "Name": "Drab Brown Very Light",
+    "RGB": [
+      220,
+      196,
+      170
+    ],
+    "Symbol": "⎁",
+    "Symbol_letter": "17",
+    "Symbol_hex_code": "0x2381",
+    "bobbin_color": "black",
+    "luminance": 0.78128
+  },
+  "632": {
+    "Hex": "#875539",
+    "Name": "Desert Sand Ultra Very Dark",
+    "RGB": [
+      135,
+      85,
+      57
+    ],
+    "Symbol": "╙",
+    "Symbol_letter": "rr",
+    "Symbol_hex_code": "0x2559",
+    "bobbin_color": "white",
+    "luminance": 0.36709
+  },
+  "640": {
+    "Hex": "#857B61",
+    "Name": "Beige Gray Very Dark",
+    "RGB": [
+      133,
+      123,
+      97
+    ],
+    "Symbol": "◧",
+    "Symbol_letter": "8o",
+    "Symbol_hex_code": "0x25E7",
+    "bobbin_color": "white",
+    "luminance": 0.48333
+  },
+  "642": {
+    "Hex": "#A49878",
+    "Name": "Beige Gray Dark",
+    "RGB": [
+      164,
+      152,
+      120
+    ],
+    "Symbol": "⌠",
+    "Symbol_letter": "0h",
+    "Symbol_hex_code": "0x2320",
+    "bobbin_color": "black",
+    "luminance": 0.59702
+  },
+  "644": {
+    "Hex": "#DDD8CB",
+    "Name": "Beige Gray Medium",
+    "RGB": [
+      221,
+      216,
+      203
+    ],
+    "Symbol": "◾",
+    "Symbol_letter": "sn",
+    "Symbol_hex_code": "0x25FE",
+    "bobbin_color": "black",
+    "luminance": 0.84755
+  },
+  "645": {
+    "Hex": "#6E655C",
+    "Name": "Beaver Gray Very Dark",
+    "RGB": [
+      110,
+      101,
+      92
+    ],
+    "Symbol": "◵",
+    "Symbol_letter": "lm",
+    "Symbol_hex_code": "0x25F5",
+    "bobbin_color": "white",
+    "luminance": 0.40103
+  },
+  "646": {
+    "Hex": "#877D73",
+    "Name": "Beaver Gray Dark",
+    "RGB": [
+      135,
+      125,
+      115
+    ],
+    "Symbol": "⍘",
+    "Symbol_letter": "3j",
+    "Symbol_hex_code": "0x2358",
+    "bobbin_color": "white",
+    "luminance": 0.4957
+  },
+  "647": {
+    "Hex": "#B0A69C",
+    "Name": "Beaver Gray Medium",
+    "RGB": [
+      176,
+      166,
+      156
+    ],
+    "Symbol": "⇊",
+    "Symbol_letter": "wi",
+    "Symbol_hex_code": "0x21CA",
+    "bobbin_color": "black",
+    "luminance": 0.65649
+  },
+  "648": {
+    "Hex": "#BCB4AC",
+    "Name": "Beaver Gray Light",
+    "RGB": [
+      188,
+      180,
+      172
+    ],
+    "Symbol": "⇪",
+    "Symbol_letter": "sf",
+    "Symbol_hex_code": "0x21EA",
+    "bobbin_color": "black",
+    "luminance": 0.71029
+  },
+  "666": {
+    "Hex": "#E31D42",
+    "Name": "Bright Red",
+    "RGB": [
+      227,
+      29,
+      66
+    ],
+    "Symbol": "↢",
+    "Symbol_letter": "es",
+    "Symbol_hex_code": "0x21A2",
+    "bobbin_color": "white",
+    "luminance": 0.28928
+  },
+  "676": {
+    "Hex": "#E5CE97",
+    "Name": "Old Gold Light",
+    "RGB": [
+      229,
+      206,
+      151
+    ],
+    "Symbol": "⍦",
+    "Symbol_letter": "ee",
+    "Symbol_hex_code": "0x2366",
+    "bobbin_color": "black",
+    "luminance": 0.81145
+  },
+  "677": {
+    "Hex": "#F5ECCB",
+    "Name": "Old Gold Very Light",
+    "RGB": [
+      245,
+      236,
+      203
+    ],
+    "Symbol": "╽",
+    "Symbol_letter": "yf",
+    "Symbol_hex_code": "0x257D",
+    "bobbin_color": "black",
+    "luminance": 0.92365
+  },
+  "680": {
+    "Hex": "#BC8D0E",
+    "Name": "Old Gold Dark",
+    "RGB": [
+      188,
+      141,
+      14
+    ],
+    "Symbol": "⇝",
+    "Symbol_letter": "7w",
+    "Symbol_hex_code": "0x21DD",
+    "bobbin_color": "black",
+    "luminance": 0.55617
+  },
+  "699": {
+    "Hex": "#056517",
+    "Name": "Green",
+    "RGB": [
+      5,
+      101,
+      23
+    ],
+    "Symbol": "↖",
+    "Symbol_letter": "ob",
+    "Symbol_hex_code": "0x2196",
+    "bobbin_color": "white",
+    "luminance": 0.29396
+  },
+  "700": {
+    "Hex": "#07731B",
+    "Name": "Green Bright",
+    "RGB": [
+      7,
+      115,
+      27
+    ],
+    "Symbol": "◙",
+    "Symbol_letter": "zn",
+    "Symbol_hex_code": "0x25D9",
+    "bobbin_color": "white",
+    "luminance": 0.33602
+  },
+  "701": {
+    "Hex": "#3F8F29",
+    "Name": "Green Light",
+    "RGB": [
+      63,
+      143,
+      41
+    ],
+    "Symbol": "⇩",
+    "Symbol_letter": "4y",
+    "Symbol_hex_code": "0x21E9",
+    "bobbin_color": "white",
+    "luminance": 0.46521
+  },
+  "702": {
+    "Hex": "#47A72F",
+    "Name": "Kelly Green",
+    "RGB": [
+      71,
+      167,
+      47
+    ],
+    "Symbol": "⇋",
+    "Symbol_letter": "6n",
+    "Symbol_hex_code": "0x21CB",
+    "bobbin_color": "black",
+    "luminance": 0.54089
+  },
+  "703": {
+    "Hex": "#7BB547",
+    "Name": "Chartreuse",
+    "RGB": [
+      123,
+      181,
+      71
+    ],
+    "Symbol": "⇙",
+    "Symbol_letter": "0z",
+    "Symbol_hex_code": "0x21D9",
+    "bobbin_color": "black",
+    "luminance": 0.6303
+  },
+  "704": {
+    "Hex": "#9ECF34",
+    "Name": "Chartreuse Bright",
+    "RGB": [
+      158,
+      207,
+      52
+    ],
+    "Symbol": "╡",
+    "Symbol_letter": "6c",
+    "Symbol_hex_code": "0x2561",
+    "bobbin_color": "black",
+    "luminance": 0.72703
+  },
+  "712": {
+    "Hex": "#FFFBEF",
+    "Name": "Cream",
+    "RGB": [
+      255,
+      251,
+      239
+    ],
+    "Symbol": "↼",
+    "Symbol_letter": "az",
+    "Symbol_hex_code": "0x21BC",
+    "bobbin_color": "black",
+    "luminance": 0.98425
+  },
+  "718": {
+    "Hex": "#9C2462",
+    "Name": "Plum",
+    "RGB": [
+      156,
+      36,
+      98
+    ],
+    "Symbol": "▾",
+    "Symbol_letter": "rz",
+    "Symbol_hex_code": "0x25BE",
+    "bobbin_color": "white",
+    "luminance": 0.25878
+  },
+  "720": {
+    "Hex": "#E55C1F",
+    "Name": "Orange Spice Dark",
+    "RGB": [
+      229,
+      92,
+      31
+    ],
+    "Symbol": "◣",
+    "Symbol_letter": "2j",
+    "Symbol_hex_code": "0x25E3",
+    "bobbin_color": "white",
+    "luminance": 0.45773
+  },
+  "721": {
+    "Hex": "#F27842",
+    "Name": "Orange Spice Medium",
+    "RGB": [
+      242,
+      120,
+      66
+    ],
+    "Symbol": "▰",
+    "Symbol_letter": "7g",
+    "Symbol_hex_code": "0x25B0",
+    "bobbin_color": "black",
+    "luminance": 0.55701
+  },
+  "722": {
+    "Hex": "#F7976F",
+    "Name": "Orange Spice Light",
+    "RGB": [
+      247,
+      151,
+      111
+    ],
+    "Symbol": "◻",
+    "Symbol_letter": "3f",
+    "Symbol_hex_code": "0x25FB",
+    "bobbin_color": "black",
+    "luminance": 0.66087
+  },
+  "725": {
+    "Hex": "#FFC840",
+    "Name": "Topaz Medium Light",
+    "RGB": [
+      255,
+      200,
+      64
+    ],
+    "Symbol": "║",
+    "Symbol_letter": "dm",
+    "Symbol_hex_code": "0x2551",
+    "bobbin_color": "black",
+    "luminance": 0.79166
+  },
+  "726": {
+    "Hex": "#FDD755",
+    "Name": "Topaz Light",
+    "RGB": [
+      253,
+      215,
+      85
+    ],
+    "Symbol": "⌘",
+    "Symbol_letter": "5m",
+    "Symbol_hex_code": "0x2318",
+    "bobbin_color": "black",
+    "luminance": 0.83801
+  },
+  "727": {
+    "Hex": "#FFF1AF",
+    "Name": "Topaz Very Light",
+    "RGB": [
+      255,
+      241,
+      175
+    ],
+    "Symbol": "⤀",
+    "Symbol_letter": "4e",
+    "Symbol_hex_code": "0x2900",
+    "bobbin_color": "black",
+    "luminance": 0.93808
+  },
+  "728": {
+    "Hex": "#E4B468",
+    "Name": "Topaz",
+    "RGB": [
+      228,
+      180,
+      104
+    ],
+    "Symbol": "⎄",
+    "Symbol_letter": "ws",
+    "Symbol_hex_code": "0x2384",
+    "bobbin_color": "black",
+    "luminance": 0.72438
+  },
+  "729": {
+    "Hex": "#D0A53E",
+    "Name": "Old Gold Medium",
+    "RGB": [
+      208,
+      165,
+      62
+    ],
+    "Symbol": "◕",
+    "Symbol_letter": "44",
+    "Symbol_hex_code": "0x25D5",
+    "bobbin_color": "black",
+    "luminance": 0.65375
+  },
+  "730": {
+    "Hex": "#827B30",
+    "Name": "Olive Green Very Dark",
+    "RGB": [
+      130,
+      123,
+      48
+    ],
+    "Symbol": "⌙",
+    "Symbol_letter": "59",
+    "Symbol_hex_code": "0x2319",
+    "bobbin_color": "white",
+    "luminance": 0.46695
+  },
+  "731": {
+    "Hex": "#938B37",
+    "Name": "Olive Green Dark",
+    "RGB": [
+      147,
+      139,
+      55
+    ],
+    "Symbol": "⇟",
+    "Symbol_letter": "db",
+    "Symbol_hex_code": "0x21DF",
+    "bobbin_color": "black",
+    "luminance": 0.52798
+  },
+  "732": {
+    "Hex": "#948C36",
+    "Name": "Olive Green",
+    "RGB": [
+      148,
+      140,
+      54
+    ],
+    "Symbol": "⎐",
+    "Symbol_letter": "ep",
+    "Symbol_hex_code": "0x2390",
+    "bobbin_color": "black",
+    "luminance": 0.53134
+  },
+  "733": {
+    "Hex": "#BCB34C",
+    "Name": "Olive Green Medium",
+    "RGB": [
+      188,
+      179,
+      76
+    ],
+    "Symbol": "◐",
+    "Symbol_letter": "6k",
+    "Symbol_hex_code": "0x25D0",
+    "bobbin_color": "black",
+    "luminance": 0.6803
+  },
+  "734": {
+    "Hex": "#C7C077",
+    "Name": "Olive Green Light",
+    "RGB": [
+      199,
+      192,
+      119
+    ],
+    "Symbol": "⇾",
+    "Symbol_letter": "qr",
+    "Symbol_hex_code": "0x21FE",
+    "bobbin_color": "black",
+    "luminance": 0.73811
+  },
+  "738": {
+    "Hex": "#ECCC9E",
+    "Name": "Tan Very Light",
+    "RGB": [
+      236,
+      204,
+      158
+    ],
+    "Symbol": "┅",
+    "Symbol_letter": "gz",
+    "Symbol_hex_code": "0x2505",
+    "bobbin_color": "black",
+    "luminance": 0.81365
+  },
+  "739": {
+    "Hex": "#F8E4C8",
+    "Name": "Tan Ultra Very Light",
+    "RGB": [
+      248,
+      228,
+      200
+    ],
+    "Symbol": "⇇",
+    "Symbol_letter": "8z",
+    "Symbol_hex_code": "0x21C7",
+    "bobbin_color": "black",
+    "luminance": 0.90286
+  },
+  "740": {
+    "Hex": "#FF8B00",
+    "Name": "Tangerine",
+    "RGB": [
+      255,
+      139,
+      0
+    ],
+    "Symbol": "╠",
+    "Symbol_letter": "sl",
+    "Symbol_hex_code": "0x2560",
+    "bobbin_color": "black",
+    "luminance": 0.60245
+  },
+  "741": {
+    "Hex": "#FFA32B",
+    "Name": "Tangerine Medium",
+    "RGB": [
+      255,
+      163,
+      43
+    ],
+    "Symbol": "▼",
+    "Symbol_letter": "1f",
+    "Symbol_hex_code": "0x25BC",
+    "bobbin_color": "black",
+    "luminance": 0.68194
+  },
+  "742": {
+    "Hex": "#FFBF57",
+    "Name": "Tangerine Light",
+    "RGB": [
+      255,
+      191,
+      87
+    ],
+    "Symbol": "⍋",
+    "Symbol_letter": "er",
+    "Symbol_hex_code": "0x234B",
+    "bobbin_color": "black",
+    "luminance": 0.77293
+  },
+  "743": {
+    "Hex": "#FED376",
+    "Name": "Yellow Medium",
+    "RGB": [
+      254,
+      211,
+      118
+    ],
+    "Symbol": "▽",
+    "Symbol_letter": "cv",
+    "Symbol_hex_code": "0x25BD",
+    "bobbin_color": "black",
+    "luminance": 0.83697
+  },
+  "744": {
+    "Hex": "#FFE793",
+    "Name": "Yellow Pale",
+    "RGB": [
+      255,
+      231,
+      147
+    ],
+    "Symbol": "△",
+    "Symbol_letter": "9v",
+    "Symbol_hex_code": "0x25B3",
+    "bobbin_color": "black",
+    "luminance": 0.90211
+  },
+  "745": {
+    "Hex": "#FFE9AD",
+    "Name": "Yellow Pale Light",
+    "RGB": [
+      255,
+      233,
+      173
+    ],
+    "Symbol": "◞",
+    "Symbol_letter": "zb",
+    "Symbol_hex_code": "0x25DE",
+    "bobbin_color": "black",
+    "luminance": 0.91508
+  },
+  "746": {
+    "Hex": "#FCFCEE",
+    "Name": "Off White",
+    "RGB": [
+      252,
+      252,
+      238
+    ],
+    "Symbol": "└",
+    "Symbol_letter": "ef",
+    "Symbol_hex_code": "0x2514",
+    "bobbin_color": "black",
+    "luminance": 0.98427
+  },
+  "747": {
+    "Hex": "#E5FCFD",
+    "Name": "Peacock Blue Very Light",
+    "RGB": [
+      229,
+      252,
+      253
+    ],
+    "Symbol": "┌",
+    "Symbol_letter": "6v",
+    "Symbol_hex_code": "0x250C",
+    "bobbin_color": "black",
+    "luminance": 0.96934
+  },
+  "754": {
+    "Hex": "#F7CBBF",
+    "Name": "Peach Light",
+    "RGB": [
+      247,
+      203,
+      191
+    ],
+    "Symbol": "⍢",
+    "Symbol_letter": "1d",
+    "Symbol_hex_code": "0x2362",
+    "bobbin_color": "black",
+    "luminance": 0.82936
+  },
+  "758": {
+    "Hex": "#EEAA9B",
+    "Name": "Terra Cotta Very Light",
+    "RGB": [
+      238,
+      170,
+      155
+    ],
+    "Symbol": "▬",
+    "Symbol_letter": "4u",
+    "Symbol_hex_code": "0x25AC",
+    "bobbin_color": "black",
+    "luminance": 0.71911
+  },
+  "760": {
+    "Hex": "#F5ADAD",
+    "Name": "Salmon",
+    "RGB": [
+      245,
+      173,
+      173
+    ],
+    "Symbol": "⇚",
+    "Symbol_letter": "av",
+    "Symbol_hex_code": "0x21DA",
+    "bobbin_color": "black",
+    "luminance": 0.73846
+  },
+  "761": {
+    "Hex": "#FFC9C9",
+    "Name": "Salmon Light",
+    "RGB": [
+      255,
+      201,
+      201
+    ],
+    "Symbol": "▯",
+    "Symbol_letter": "0f",
+    "Symbol_hex_code": "0x25AF",
+    "bobbin_color": "black",
+    "luminance": 0.83326
+  },
+  "762": {
+    "Hex": "#ECECEC",
+    "Name": "Pearl Gray Very Light",
+    "RGB": [
+      236,
+      236,
+      236
+    ],
+    "Symbol": "▻",
+    "Symbol_letter": "lv",
+    "Symbol_hex_code": "0x25BB",
+    "bobbin_color": "black",
+    "luminance": 0.92549
+  },
+  "772": {
+    "Hex": "#E4ECD4",
+    "Name": "Yellow Green Very Light",
+    "RGB": [
+      228,
+      236,
+      212
+    ],
+    "Symbol": "╻",
+    "Symbol_letter": "9w",
+    "Symbol_hex_code": "0x257B",
+    "bobbin_color": "black",
+    "luminance": 0.91203
+  },
+  "775": {
+    "Hex": "#D9EBF1",
+    "Name": "Baby Blue Very Light",
+    "RGB": [
+      217,
+      235,
+      241
+    ],
+    "Symbol": "╭",
+    "Symbol_letter": "0x",
+    "Symbol_hex_code": "0x256D",
+    "bobbin_color": "black",
+    "luminance": 0.90826
+  },
+  "776": {
+    "Hex": "#FCB0B9",
+    "Name": "Pink Medium",
+    "RGB": [
+      252,
+      176,
+      185
+    ],
+    "Symbol": "⌛",
+    "Symbol_letter": "qa",
+    "Symbol_hex_code": "0x231B",
+    "bobbin_color": "black",
+    "luminance": 0.75611
+  },
+  "777": {
+    "Hex": "#913546",
+    "Name": "Raspberry Very Dark",
+    "RGB": [
+      145,
+      53,
+      70
+    ],
+    "Symbol": "┞",
+    "Symbol_letter": "gl",
+    "Symbol_hex_code": "0x251E",
+    "bobbin_color": "white",
+    "luminance": 0.28936
+  },
+  "778": {
+    "Hex": "#DFB3BB",
+    "Name": "Antique Mauve Very Light",
+    "RGB": [
+      223,
+      179,
+      187
+    ],
+    "Symbol": "↯",
+    "Symbol_letter": "6e",
+    "Symbol_hex_code": "0x21AF",
+    "bobbin_color": "black",
+    "luminance": 0.74091
+  },
+  "779": {
+    "Hex": "#624B45",
+    "Name": "Cocoa Dark",
+    "RGB": [
+      98,
+      75,
+      69
+    ],
+    "Symbol": "↕",
+    "Symbol_letter": "4h",
+    "Symbol_hex_code": "0x2195",
+    "bobbin_color": "white",
+    "luminance": 0.31159
+  },
+  "780": {
+    "Hex": "#94631A",
+    "Name": "Topaz Ultra Very Dark",
+    "RGB": [
+      148,
+      99,
+      26
+    ],
+    "Symbol": "◩",
+    "Symbol_letter": "6p",
+    "Symbol_hex_code": "0x25E9",
+    "bobbin_color": "white",
+    "luminance": 0.40842
+  },
+  "781": {
+    "Hex": "#A26D20",
+    "Name": "Topaz Very Dark",
+    "RGB": [
+      162,
+      109,
+      32
+    ],
+    "Symbol": "⎢",
+    "Symbol_letter": "89",
+    "Symbol_hex_code": "0x23A2",
+    "bobbin_color": "white",
+    "luminance": 0.44984
+  },
+  "782": {
+    "Hex": "#AE7720",
+    "Name": "Topaz Dark",
+    "RGB": [
+      174,
+      119,
+      32
+    ],
+    "Symbol": "▱",
+    "Symbol_letter": "7v",
+    "Symbol_hex_code": "0x25B1",
+    "bobbin_color": "white",
+    "luminance": 0.48789
+  },
+  "783": {
+    "Hex": "#CE9124",
+    "Name": "Topaz Medium",
+    "RGB": [
+      206,
+      145,
+      36
+    ],
+    "Symbol": "⎌",
+    "Symbol_letter": "df",
+    "Symbol_hex_code": "0x238C",
+    "bobbin_color": "black",
+    "luminance": 0.58862
+  },
+  "791": {
+    "Hex": "#464563",
+    "Name": "Cornflower Blue Very Dark",
+    "RGB": [
+      70,
+      69,
+      99
+    ],
+    "Symbol": "⍧",
+    "Symbol_letter": "wa",
+    "Symbol_hex_code": "0x2367",
+    "bobbin_color": "white",
+    "luminance": 0.27992
+  },
+  "792": {
+    "Hex": "#555B7B",
+    "Name": "Cornflower Blue Dark",
+    "RGB": [
+      85,
+      91,
+      123
+    ],
+    "Symbol": "┨",
+    "Symbol_letter": "sb",
+    "Symbol_hex_code": "0x2528",
+    "bobbin_color": "white",
+    "luminance": 0.36092
+  },
+  "793": {
+    "Hex": "#707DA2",
+    "Name": "Cornflower Blue Medium",
+    "RGB": [
+      112,
+      125,
+      162
+    ],
+    "Symbol": "┵",
+    "Symbol_letter": "0e",
+    "Symbol_hex_code": "0x2535",
+    "bobbin_color": "white",
+    "luminance": 0.48983
+  },
+  "794": {
+    "Hex": "#8F9CC1",
+    "Name": "Cornflower Blue Light",
+    "RGB": [
+      143,
+      156,
+      193
+    ],
+    "Symbol": "▣",
+    "Symbol_letter": "1v",
+    "Symbol_hex_code": "0x25A3",
+    "bobbin_color": "black",
+    "luminance": 0.6114
+  },
+  "796": {
+    "Hex": "#11416D",
+    "Name": "Royal Blue Dark",
+    "RGB": [
+      17,
+      65,
+      109
+    ],
+    "Symbol": "⎅",
+    "Symbol_letter": "9c",
+    "Symbol_hex_code": "0x2385",
+    "bobbin_color": "white",
+    "luminance": 0.22734
+  },
+  "797": {
+    "Hex": "#13477D",
+    "Name": "Royal Blue",
+    "RGB": [
+      19,
+      71,
+      125
+    ],
+    "Symbol": "↪",
+    "Symbol_letter": "im",
+    "Symbol_hex_code": "0x21AA",
+    "bobbin_color": "white",
+    "luminance": 0.25037
+  },
+  "798": {
+    "Hex": "#466A8E",
+    "Name": "Delft Blue Dark",
+    "RGB": [
+      70,
+      106,
+      142
+    ],
+    "Symbol": "▮",
+    "Symbol_letter": "5y",
+    "Symbol_hex_code": "0x25AE",
+    "bobbin_color": "white",
+    "luminance": 0.39587
+  },
+  "799": {
+    "Hex": "#748EB6",
+    "Name": "Delft Blue Medium",
+    "RGB": [
+      116,
+      142,
+      182
+    ],
+    "Symbol": "⍳",
+    "Symbol_letter": "ui",
+    "Symbol_hex_code": "0x2373",
+    "bobbin_color": "black",
+    "luminance": 0.54651
+  },
+  "800": {
+    "Hex": "#C0CCDE",
+    "Name": "Delft Blue Pale",
+    "RGB": [
+      192,
+      204,
+      222
+    ],
+    "Symbol": "⍹",
+    "Symbol_letter": "3g",
+    "Symbol_hex_code": "0x2379",
+    "bobbin_color": "black",
+    "luminance": 0.79509
+  },
+  "801": {
+    "Hex": "#653919",
+    "Name": "Coffee Brown Dark",
+    "RGB": [
+      101,
+      57,
+      25
+    ],
+    "Symbol": "┪",
+    "Symbol_letter": "xb",
+    "Symbol_hex_code": "0x252A",
+    "bobbin_color": "white",
+    "luminance": 0.25115
+  },
+  "803": {
+    "Hex": "#2C597C",
+    "Name": "Baby Blue Ultra Very Dark",
+    "RGB": [
+      44,
+      89,
+      124
+    ],
+    "Symbol": "╉",
+    "Symbol_letter": "ql",
+    "Symbol_hex_code": "0x2549",
+    "bobbin_color": "white",
+    "luminance": 0.32141
+  },
+  "806": {
+    "Hex": "#3D95A5",
+    "Name": "Peacock Blue Dark",
+    "RGB": [
+      61,
+      149,
+      165
+    ],
+    "Symbol": "⍪",
+    "Symbol_letter": "2d",
+    "Symbol_hex_code": "0x236A",
+    "bobbin_color": "black",
+    "luminance": 0.51548
+  },
+  "807": {
+    "Hex": "#64ABBA",
+    "Name": "Peacock Blue",
+    "RGB": [
+      100,
+      171,
+      186
+    ],
+    "Symbol": "⌍",
+    "Symbol_letter": "ib",
+    "Symbol_hex_code": "0x230D",
+    "bobbin_color": "black",
+    "luminance": 0.61564
+  },
+  "809": {
+    "Hex": "#94A8C6",
+    "Name": "Delft Blue",
+    "RGB": [
+      148,
+      168,
+      198
+    ],
+    "Symbol": "◃",
+    "Symbol_letter": "rt",
+    "Symbol_hex_code": "0x25C3",
+    "bobbin_color": "black",
+    "luminance": 0.65064
+  },
+  "813": {
+    "Hex": "#A1C2D7",
+    "Name": "Blue Light",
+    "RGB": [
+      161,
+      194,
+      215
+    ],
+    "Symbol": "⌧",
+    "Symbol_letter": "yi",
+    "Symbol_hex_code": "0x2327",
+    "bobbin_color": "black",
+    "luminance": 0.73922
+  },
+  "814": {
+    "Hex": "#7B001B",
+    "Name": "Garnet Dark",
+    "RGB": [
+      123,
+      0,
+      27
+    ],
+    "Symbol": "⌹",
+    "Symbol_letter": "ux",
+    "Symbol_hex_code": "0x2339",
+    "bobbin_color": "white",
+    "luminance": 0.11019
+  },
+  "815": {
+    "Hex": "#87071F",
+    "Name": "Garnet Medium",
+    "RGB": [
+      135,
+      7,
+      31
+    ],
+    "Symbol": "⎇",
+    "Symbol_letter": "lx",
+    "Symbol_hex_code": "0x2387",
+    "bobbin_color": "white",
+    "luminance": 0.14096
+  },
+  "816": {
+    "Hex": "#970B23",
+    "Name": "Garnet",
+    "RGB": [
+      151,
+      11,
+      35
+    ],
+    "Symbol": "╣",
+    "Symbol_letter": "wx",
+    "Symbol_hex_code": "0x2563",
+    "bobbin_color": "white",
+    "luminance": 0.16665
+  },
+  "817": {
+    "Hex": "#BB051F",
+    "Name": "Coral Red Very Dark",
+    "RGB": [
+      187,
+      5,
+      31
+    ],
+    "Symbol": "✀",
+    "Symbol_letter": "to",
+    "Symbol_hex_code": "0x2700",
+    "bobbin_color": "white",
+    "luminance": 0.17871
+  },
+  "818": {
+    "Hex": "#FFDFD9",
+    "Name": "Baby Pink",
+    "RGB": [
+      255,
+      223,
+      217
+    ],
+    "Symbol": "⎗",
+    "Symbol_letter": "8t",
+    "Symbol_hex_code": "0x2397",
+    "bobbin_color": "black",
+    "luminance": 0.89949
+  },
+  "819": {
+    "Hex": "#FFEEEB",
+    "Name": "Baby Pink Light",
+    "RGB": [
+      255,
+      238,
+      235
+    ],
+    "Symbol": "◹",
+    "Symbol_letter": "6j",
+    "Symbol_hex_code": "0x25F9",
+    "bobbin_color": "black",
+    "luminance": 0.94666
+  },
+  "820": {
+    "Hex": "#0E365C",
+    "Name": "Royal Blue Very Dark",
+    "RGB": [
+      14,
+      54,
+      92
+    ],
+    "Symbol": "⌝",
+    "Symbol_letter": "yh",
+    "Symbol_hex_code": "0x231D",
+    "bobbin_color": "white",
+    "luminance": 0.18917
+  },
+  "822": {
+    "Hex": "#E7E2D3",
+    "Name": "Beige Gray Light",
+    "RGB": [
+      231,
+      226,
+      211
+    ],
+    "Symbol": "─",
+    "Symbol_letter": "aj",
+    "Symbol_hex_code": "0x2500",
+    "bobbin_color": "black",
+    "luminance": 0.8862
+  },
+  "823": {
+    "Hex": "#213063",
+    "Name": "Navy Blue Dark",
+    "RGB": [
+      33,
+      48,
+      99
+    ],
+    "Symbol": "⬀",
+    "Symbol_letter": "3d",
+    "Symbol_hex_code": "0x2B00",
+    "bobbin_color": "white",
+    "luminance": 0.19017
+  },
+  "824": {
+    "Hex": "#396987",
+    "Name": "Blue Very Dark",
+    "RGB": [
+      57,
+      105,
+      135
+    ],
+    "Symbol": "╅",
+    "Symbol_letter": "jl",
+    "Symbol_hex_code": "0x2545",
+    "bobbin_color": "white",
+    "luminance": 0.38024
+  },
+  "825": {
+    "Hex": "#4781A5",
+    "Name": "Blue Dark",
+    "RGB": [
+      71,
+      129,
+      165
+    ],
+    "Symbol": "◥",
+    "Symbol_letter": "1q",
+    "Symbol_hex_code": "0x25E5",
+    "bobbin_color": "white",
+    "luminance": 0.46772
+  },
+  "826": {
+    "Hex": "#6B9EBF",
+    "Name": "Blue Medium",
+    "RGB": [
+      107,
+      158,
+      191
+    ],
+    "Symbol": "↘",
+    "Symbol_letter": "eg",
+    "Symbol_hex_code": "0x2198",
+    "bobbin_color": "black",
+    "luminance": 0.58643
+  },
+  "827": {
+    "Hex": "#BDDDED",
+    "Name": "Blue Very Light",
+    "RGB": [
+      189,
+      221,
+      237
+    ],
+    "Symbol": "⌟",
+    "Symbol_letter": "fg",
+    "Symbol_hex_code": "0x231F",
+    "bobbin_color": "black",
+    "luminance": 0.84452
+  },
+  "828": {
+    "Hex": "#C5E8ED",
+    "Name": "Sky Blue Very Light",
+    "RGB": [
+      197,
+      232,
+      237
+    ],
+    "Symbol": "↞",
+    "Symbol_letter": "1k",
+    "Symbol_hex_code": "0x219E",
+    "bobbin_color": "black",
+    "luminance": 0.88204
+  },
+  "829": {
+    "Hex": "#7E6B42",
+    "Name": "Golden Olive Very Dark",
+    "RGB": [
+      126,
+      107,
+      66
+    ],
+    "Symbol": "┫",
+    "Symbol_letter": "7c",
+    "Symbol_hex_code": "0x252B",
+    "bobbin_color": "white",
+    "luminance": 0.42384
+  },
+  "830": {
+    "Hex": "#8D784B",
+    "Name": "Golden Olive Dark",
+    "RGB": [
+      141,
+      120,
+      75
+    ],
+    "Symbol": "╦",
+    "Symbol_letter": "0q",
+    "Symbol_hex_code": "0x2566",
+    "bobbin_color": "white",
+    "luminance": 0.47536
+  },
+  "831": {
+    "Hex": "#AA8F56",
+    "Name": "Golden Olive Medium",
+    "RGB": [
+      170,
+      143,
+      86
+    ],
+    "Symbol": "⍿",
+    "Symbol_letter": "2g",
+    "Symbol_hex_code": "0x237F",
+    "bobbin_color": "black",
+    "luminance": 0.56716
+  },
+  "832": {
+    "Hex": "#BD9B51",
+    "Name": "Golden Olive",
+    "RGB": [
+      189,
+      155,
+      81
+    ],
+    "Symbol": "↵",
+    "Symbol_letter": "11",
+    "Symbol_hex_code": "0x21B5",
+    "bobbin_color": "black",
+    "luminance": 0.61524
+  },
+  "833": {
+    "Hex": "#C8AB6C",
+    "Name": "Golden Olive Light",
+    "RGB": [
+      200,
+      171,
+      108
+    ],
+    "Symbol": "◱",
+    "Symbol_letter": "4k",
+    "Symbol_hex_code": "0x25F1",
+    "bobbin_color": "black",
+    "luminance": 0.67693
+  },
+  "834": {
+    "Hex": "#DBBE7F",
+    "Name": "Golden Olive Very Light",
+    "RGB": [
+      219,
+      190,
+      127
+    ],
+    "Symbol": "⎚",
+    "Symbol_letter": "gb",
+    "Symbol_hex_code": "0x239A",
+    "bobbin_color": "black",
+    "luminance": 0.75144
+  },
+  "838": {
+    "Hex": "#594937",
+    "Name": "Beige Brown Very Dark",
+    "RGB": [
+      89,
+      73,
+      55
+    ],
+    "Symbol": "⍉",
+    "Symbol_letter": "ym",
+    "Symbol_hex_code": "0x2349",
+    "bobbin_color": "white",
+    "luminance": 0.29452
+  },
+  "839": {
+    "Hex": "#675541",
+    "Name": "Beige Brown Dark",
+    "RGB": [
+      103,
+      85,
+      65
+    ],
+    "Symbol": "⍕",
+    "Symbol_letter": "yl",
+    "Symbol_hex_code": "0x2355",
+    "bobbin_color": "white",
+    "luminance": 0.34268
+  },
+  "840": {
+    "Hex": "#9A7C5C",
+    "Name": "Beige Brown Medium",
+    "RGB": [
+      154,
+      124,
+      92
+    ],
+    "Symbol": "⌚",
+    "Symbol_letter": "0w",
+    "Symbol_hex_code": "0x231A",
+    "bobbin_color": "black",
+    "luminance": 0.50223
+  },
+  "841": {
+    "Hex": "#B69B7E",
+    "Name": "Beige Brown Light",
+    "RGB": [
+      182,
+      155,
+      126
+    ],
+    "Symbol": "↻",
+    "Symbol_letter": "rp",
+    "Symbol_hex_code": "0x21BB",
+    "bobbin_color": "black",
+    "luminance": 0.62214
+  },
+  "842": {
+    "Hex": "#D1BAA1",
+    "Name": "Beige Brown Very Light",
+    "RGB": [
+      209,
+      186,
+      161
+    ],
+    "Symbol": "┃",
+    "Symbol_letter": "wg",
+    "Symbol_hex_code": "0x2503",
+    "bobbin_color": "black",
+    "luminance": 0.74151
+  },
+  "844": {
+    "Hex": "#484848",
+    "Name": "Beaver Gray Ultra Dark",
+    "RGB": [
+      72,
+      72,
+      72
+    ],
+    "Symbol": "⇕",
+    "Symbol_letter": "6o",
+    "Symbol_hex_code": "0x21D5",
+    "bobbin_color": "white",
+    "luminance": 0.28235
+  },
+  "869": {
+    "Hex": "#835E39",
+    "Name": "Hazelnut Brown Very Dark",
+    "RGB": [
+      131,
+      94,
+      57
+    ],
+    "Symbol": "╊",
+    "Symbol_letter": "km",
+    "Symbol_hex_code": "0x254A",
+    "bobbin_color": "white",
+    "luminance": 0.389
+  },
+  "890": {
+    "Hex": "#184923",
+    "Name": "Pistachio Grn Ultra Very Dark",
+    "RGB": [
+      23,
+      73,
+      35
+    ],
+    "Symbol": "⍚",
+    "Symbol_letter": "ek",
+    "Symbol_hex_code": "0x235A",
+    "bobbin_color": "white",
+    "luminance": 0.23383
+  },
+  "891": {
+    "Hex": "#FF5773",
+    "Name": "Carnation Dark",
+    "RGB": [
+      255,
+      87,
+      115
+    ],
+    "Symbol": "⇉",
+    "Symbol_letter": "jb",
+    "Symbol_hex_code": "0x21C9",
+    "bobbin_color": "white",
+    "luminance": 0.48917
+  },
+  "892": {
+    "Hex": "#FF798C",
+    "Name": "Carnation Medium",
+    "RGB": [
+      255,
+      121,
+      140
+    ],
+    "Symbol": "┯",
+    "Symbol_letter": "5h",
+    "Symbol_hex_code": "0x252F",
+    "bobbin_color": "black",
+    "luminance": 0.59161
+  },
+  "893": {
+    "Hex": "#FC90A2",
+    "Name": "Carnation Light",
+    "RGB": [
+      252,
+      144,
+      162
+    ],
+    "Symbol": "⌣",
+    "Symbol_letter": "23",
+    "Symbol_hex_code": "0x2323",
+    "bobbin_color": "black",
+    "luminance": 0.65984
+  },
+  "894": {
+    "Hex": "#FFB2BB",
+    "Name": "Carnation Very Light",
+    "RGB": [
+      255,
+      178,
+      187
+    ],
+    "Symbol": "⎑",
+    "Symbol_letter": "1u",
+    "Symbol_hex_code": "0x2391",
+    "bobbin_color": "black",
+    "luminance": 0.76478
+  },
+  "895": {
+    "Hex": "#1B5300",
+    "Name": "Hunter Green Very Dark",
+    "RGB": [
+      27,
+      83,
+      0
+    ],
+    "Symbol": "⇣",
+    "Symbol_letter": "22",
+    "Symbol_hex_code": "0x21E3",
+    "bobbin_color": "white",
+    "luminance": 0.2553
+  },
+  "898": {
+    "Hex": "#492A13",
+    "Name": "Coffee Brown Very Dark",
+    "RGB": [
+      73,
+      42,
+      19
+    ],
+    "Symbol": "╼",
+    "Symbol_letter": "8j",
+    "Symbol_hex_code": "0x257C",
+    "bobbin_color": "white",
+    "luminance": 0.18404
+  },
+  "899": {
+    "Hex": "#F27688",
+    "Name": "Rose Medium",
+    "RGB": [
+      242,
+      118,
+      136
+    ],
+    "Symbol": "↹",
+    "Symbol_letter": "77",
+    "Symbol_hex_code": "0x21B9",
+    "bobbin_color": "black",
+    "luminance": 0.57122
+  },
+  "900": {
+    "Hex": "#D15807",
+    "Name": "Burnt Orange Dark",
+    "RGB": [
+      209,
+      88,
+      7
+    ],
+    "Symbol": "⇳",
+    "Symbol_letter": "cc",
+    "Symbol_hex_code": "0x21F3",
+    "bobbin_color": "white",
+    "luminance": 0.42304
+  },
+  "902": {
+    "Hex": "#822637",
+    "Name": "Garnet Very Dark",
+    "RGB": [
+      130,
+      38,
+      55
+    ],
+    "Symbol": "⌐",
+    "Symbol_letter": "12",
+    "Symbol_hex_code": "0x2310",
+    "bobbin_color": "white",
+    "luminance": 0.23054
+  },
+  "904": {
+    "Hex": "#557822",
+    "Name": "Parrot Green Very Dark",
+    "RGB": [
+      85,
+      120,
+      34
+    ],
+    "Symbol": "⇸",
+    "Symbol_letter": "gm",
+    "Symbol_hex_code": "0x21F8",
+    "bobbin_color": "white",
+    "luminance": 0.41706
+  },
+  "905": {
+    "Hex": "#628A28",
+    "Name": "Parrot Green Dark",
+    "RGB": [
+      98,
+      138,
+      40
+    ],
+    "Symbol": "◒",
+    "Symbol_letter": "lz",
+    "Symbol_hex_code": "0x25D2",
+    "bobbin_color": "white",
+    "luminance": 0.48008
+  },
+  "906": {
+    "Hex": "#7FB335",
+    "Name": "Parrot Green Medium",
+    "RGB": [
+      127,
+      179,
+      53
+    ],
+    "Symbol": "┼",
+    "Symbol_letter": "9j",
+    "Symbol_hex_code": "0x253C",
+    "bobbin_color": "black",
+    "luminance": 0.62293
+  },
+  "907": {
+    "Hex": "#C7E666",
+    "Name": "Parrot Green Light",
+    "RGB": [
+      199,
+      230,
+      102
+    ],
+    "Symbol": "⌇",
+    "Symbol_letter": "pz",
+    "Symbol_hex_code": "0x2307",
+    "bobbin_color": "black",
+    "luminance": 0.83987
+  },
+  "909": {
+    "Hex": "#156F49",
+    "Name": "Emerald Green Very Dark",
+    "RGB": [
+      21,
+      111,
+      73
+    ],
+    "Symbol": "⌂",
+    "Symbol_letter": "3p",
+    "Symbol_hex_code": "0x2302",
+    "bobbin_color": "white",
+    "luminance": 0.3495
+  },
+  "910": {
+    "Hex": "#187E56",
+    "Name": "Emerald Green Dark",
+    "RGB": [
+      24,
+      126,
+      86
+    ],
+    "Symbol": "◷",
+    "Symbol_letter": "il",
+    "Symbol_hex_code": "0x25F7",
+    "bobbin_color": "white",
+    "luminance": 0.39775
+  },
+  "911": {
+    "Hex": "#189065",
+    "Name": "Emerald Green Medium",
+    "RGB": [
+      24,
+      144,
+      101
+    ],
+    "Symbol": "←",
+    "Symbol_letter": "sj",
+    "Symbol_hex_code": "0x2190",
+    "bobbin_color": "white",
+    "luminance": 0.45248
+  },
+  "912": {
+    "Hex": "#1B9D6B",
+    "Name": "Emerald Green Light",
+    "RGB": [
+      27,
+      157,
+      107
+    ],
+    "Symbol": "═",
+    "Symbol_letter": "kv",
+    "Symbol_hex_code": "0x2550",
+    "bobbin_color": "white",
+    "luminance": 0.49315
+  },
+  "913": {
+    "Hex": "#6DAB77",
+    "Name": "Nile Green Medium",
+    "RGB": [
+      109,
+      171,
+      119
+    ],
+    "Symbol": "⌦",
+    "Symbol_letter": "os",
+    "Symbol_hex_code": "0x2326",
+    "bobbin_color": "black",
+    "luminance": 0.60417
+  },
+  "915": {
+    "Hex": "#820043",
+    "Name": "Plum Dark",
+    "RGB": [
+      130,
+      0,
+      67
+    ],
+    "Symbol": "┴",
+    "Symbol_letter": "9g",
+    "Symbol_hex_code": "0x2534",
+    "bobbin_color": "white",
+    "luminance": 0.12735
+  },
+  "917": {
+    "Hex": "#9B1359",
+    "Name": "Plum Medium",
+    "RGB": [
+      155,
+      19,
+      89
+    ],
+    "Symbol": "┄",
+    "Symbol_letter": "ez",
+    "Symbol_hex_code": "0x2504",
+    "bobbin_color": "white",
+    "luminance": 0.20772
+  },
+  "918": {
+    "Hex": "#82340A",
+    "Name": "Red Copper Dark",
+    "RGB": [
+      130,
+      52,
+      10
+    ],
+    "Symbol": "□",
+    "Symbol_letter": "as",
+    "Symbol_hex_code": "0x25A1",
+    "bobbin_color": "white",
+    "luminance": 0.25706
+  },
+  "919": {
+    "Hex": "#A64510",
+    "Name": "Red Copper",
+    "RGB": [
+      166,
+      69,
+      16
+    ],
+    "Symbol": "╚",
+    "Symbol_letter": "0d",
+    "Symbol_hex_code": "0x255A",
+    "bobbin_color": "white",
+    "luminance": 0.33645
+  },
+  "920": {
+    "Hex": "#AC5414",
+    "Name": "Copper Medium",
+    "RGB": [
+      172,
+      84,
+      20
+    ],
+    "Symbol": "┇",
+    "Symbol_letter": "28",
+    "Symbol_hex_code": "0x2507",
+    "bobbin_color": "white",
+    "luminance": 0.38466
+  },
+  "921": {
+    "Hex": "#C66218",
+    "Name": "Copper",
+    "RGB": [
+      198,
+      98,
+      24
+    ],
+    "Symbol": "⍞",
+    "Symbol_letter": "pb",
+    "Symbol_hex_code": "0x235E",
+    "bobbin_color": "white",
+    "luminance": 0.44673
+  },
+  "922": {
+    "Hex": "#E27323",
+    "Name": "Copper Light",
+    "RGB": [
+      226,
+      115,
+      35
+    ],
+    "Symbol": "⍓",
+    "Symbol_letter": "5n",
+    "Symbol_hex_code": "0x2353",
+    "bobbin_color": "black",
+    "luminance": 0.52087
+  },
+  "924": {
+    "Hex": "#566A6A",
+    "Name": "Gray Green Vy Dark",
+    "RGB": [
+      86,
+      106,
+      106
+    ],
+    "Symbol": "⇨",
+    "Symbol_letter": "qx",
+    "Symbol_hex_code": "0x21E8",
+    "bobbin_color": "white",
+    "luminance": 0.39901
+  },
+  "926": {
+    "Hex": "#98AEAE",
+    "Name": "Gray Green Medium",
+    "RGB": [
+      152,
+      174,
+      174
+    ],
+    "Symbol": "◨",
+    "Symbol_letter": "34",
+    "Symbol_hex_code": "0x25E8",
+    "bobbin_color": "black",
+    "luminance": 0.66401
+  },
+  "927": {
+    "Hex": "#BDCBCB",
+    "Name": "Gray Green Light",
+    "RGB": [
+      189,
+      203,
+      203
+    ],
+    "Symbol": "╺",
+    "Symbol_letter": "9a",
+    "Symbol_hex_code": "0x257A",
+    "bobbin_color": "black",
+    "luminance": 0.78441
+  },
+  "928": {
+    "Hex": "#DDE3E3",
+    "Name": "Gray Green Very Light",
+    "RGB": [
+      221,
+      227,
+      227
+    ],
+    "Symbol": "╃",
+    "Symbol_letter": "2c",
+    "Symbol_hex_code": "0x2543",
+    "bobbin_color": "black",
+    "luminance": 0.88519
+  },
+  "930": {
+    "Hex": "#455C71",
+    "Name": "Antique Blue Dark",
+    "RGB": [
+      69,
+      92,
+      113
+    ],
+    "Symbol": "⇆",
+    "Symbol_letter": "ri",
+    "Symbol_hex_code": "0x21C6",
+    "bobbin_color": "white",
+    "luminance": 0.34755
+  },
+  "931": {
+    "Hex": "#6A859E",
+    "Name": "Antique Blue Medium",
+    "RGB": [
+      106,
+      133,
+      158
+    ],
+    "Symbol": "╩",
+    "Symbol_letter": "6g",
+    "Symbol_hex_code": "0x2569",
+    "bobbin_color": "black",
+    "luminance": 0.50614
+  },
+  "932": {
+    "Hex": "#A2B5C6",
+    "Name": "Antique Blue Light",
+    "RGB": [
+      162,
+      181,
+      198
+    ],
+    "Symbol": "▿",
+    "Symbol_letter": "qj",
+    "Symbol_hex_code": "0x25BF",
+    "bobbin_color": "black",
+    "luminance": 0.69878
+  },
+  "934": {
+    "Hex": "#313919",
+    "Name": "Avocado Grn Black",
+    "RGB": [
+      49,
+      57,
+      25
+    ],
+    "Symbol": "►",
+    "Symbol_letter": "9n",
+    "Symbol_hex_code": "0x25BA",
+    "bobbin_color": "white",
+    "luminance": 0.2078
+  },
+  "935": {
+    "Hex": "#424D21",
+    "Name": "Avocado Green Dark",
+    "RGB": [
+      66,
+      77,
+      33
+    ],
+    "Symbol": "⍥",
+    "Symbol_letter": "ak",
+    "Symbol_hex_code": "0x2365",
+    "bobbin_color": "white",
+    "luminance": 0.28033
+  },
+  "936": {
+    "Hex": "#4C5826",
+    "Name": "Avocado Green Very Dark",
+    "RGB": [
+      76,
+      88,
+      38
+    ],
+    "Symbol": "⎛",
+    "Symbol_letter": "68",
+    "Symbol_hex_code": "0x239B",
+    "bobbin_color": "white",
+    "luminance": 0.32094
+  },
+  "937": {
+    "Hex": "#627133",
+    "Name": "Avocado Green Medium",
+    "RGB": [
+      98,
+      113,
+      51
+    ],
+    "Symbol": "╆",
+    "Symbol_letter": "ik",
+    "Symbol_hex_code": "0x2546",
+    "bobbin_color": "white",
+    "luminance": 0.41308
+  },
+  "938": {
+    "Hex": "#361F0E",
+    "Name": "Coffee Brown Ultra Dark",
+    "RGB": [
+      54,
+      31,
+      14
+    ],
+    "Symbol": "◲",
+    "Symbol_letter": "ix",
+    "Symbol_hex_code": "0x25F2",
+    "bobbin_color": "white",
+    "luminance": 0.13593
+  },
+  "939": {
+    "Hex": "#1B2853",
+    "Name": "Navy Blue Very Dark",
+    "RGB": [
+      27,
+      40,
+      83
+    ],
+    "Symbol": "⍝",
+    "Symbol_letter": "6q",
+    "Symbol_hex_code": "0x235D",
+    "bobbin_color": "white",
+    "luminance": 0.1582
+  },
+  "943": {
+    "Hex": "#3D9384",
+    "Name": "Green Bright Medium",
+    "RGB": [
+      61,
+      147,
+      132
+    ],
+    "Symbol": "╍",
+    "Symbol_letter": "3o",
+    "Symbol_hex_code": "0x254D",
+    "bobbin_color": "black",
+    "luminance": 0.50052
+  },
+  "945": {
+    "Hex": "#FBD5BB",
+    "Name": "Tawny",
+    "RGB": [
+      251,
+      213,
+      187
+    ],
+    "Symbol": "⌯",
+    "Symbol_letter": "wj",
+    "Symbol_hex_code": "0x232F",
+    "bobbin_color": "black",
+    "luminance": 0.85961
+  },
+  "946": {
+    "Hex": "#EB6307",
+    "Name": "Burnt Orange Medium",
+    "RGB": [
+      235,
+      99,
+      7
+    ],
+    "Symbol": "⎎",
+    "Symbol_letter": "1h",
+    "Symbol_hex_code": "0x238E",
+    "bobbin_color": "white",
+    "luminance": 0.47557
+  },
+  "947": {
+    "Hex": "#FF7B4D",
+    "Name": "Burnt Orange",
+    "RGB": [
+      255,
+      123,
+      77
+    ],
+    "Symbol": "⌱",
+    "Symbol_letter": "qt",
+    "Symbol_hex_code": "0x2331",
+    "bobbin_color": "black",
+    "luminance": 0.57938
+  },
+  "948": {
+    "Hex": "#FEE7DA",
+    "Name": "Peach Very Light",
+    "RGB": [
+      254,
+      231,
+      218
+    ],
+    "Symbol": "◗",
+    "Symbol_letter": "0k",
+    "Symbol_hex_code": "0x25D7",
+    "bobbin_color": "black",
+    "luminance": 0.92138
+  },
+  "950": {
+    "Hex": "#EED3C4",
+    "Name": "Desert Sand Light",
+    "RGB": [
+      238,
+      211,
+      196
+    ],
+    "Symbol": "⍴",
+    "Symbol_letter": "tz",
+    "Symbol_hex_code": "0x2374",
+    "bobbin_color": "black",
+    "luminance": 0.84571
+  },
+  "951": {
+    "Hex": "#FFE2CF",
+    "Name": "Tawny Light",
+    "RGB": [
+      255,
+      226,
+      207
+    ],
+    "Symbol": "◪",
+    "Symbol_letter": "hm",
+    "Symbol_hex_code": "0x25EA",
+    "bobbin_color": "black",
+    "luminance": 0.90507
+  },
+  "954": {
+    "Hex": "#88BA91",
+    "Name": "Nile Green",
+    "RGB": [
+      136,
+      186,
+      145
+    ],
+    "Symbol": "╎",
+    "Symbol_letter": "qf",
+    "Symbol_hex_code": "0x254E",
+    "bobbin_color": "black",
+    "luminance": 0.67612
+  },
+  "955": {
+    "Hex": "#A2D6AD",
+    "Name": "Nile Green Light",
+    "RGB": [
+      162,
+      214,
+      173
+    ],
+    "Symbol": "◦",
+    "Symbol_letter": "0r",
+    "Symbol_hex_code": "0x25E6",
+    "bobbin_color": "black",
+    "luminance": 0.78425
+  },
+  "956": {
+    "Hex": "#FF9191",
+    "Name": "Geranium",
+    "RGB": [
+      255,
+      145,
+      145
+    ],
+    "Symbol": "┐",
+    "Symbol_letter": "4d",
+    "Symbol_hex_code": "0x2510",
+    "bobbin_color": "black",
+    "luminance": 0.66034
+  },
+  "957": {
+    "Hex": "#FDB5B5",
+    "Name": "Geranium Pale",
+    "RGB": [
+      253,
+      181,
+      181
+    ],
+    "Symbol": "↣",
+    "Symbol_letter": "6u",
+    "Symbol_hex_code": "0x21A3",
+    "bobbin_color": "black",
+    "luminance": 0.76983
+  },
+  "958": {
+    "Hex": "#3EB6A1",
+    "Name": "Sea Green Dark",
+    "RGB": [
+      62,
+      182,
+      161
+    ],
+    "Symbol": "⇺",
+    "Symbol_letter": "dx",
+    "Symbol_hex_code": "0x21FA",
+    "bobbin_color": "black",
+    "luminance": 0.60773
+  },
+  "959": {
+    "Hex": "#59C7B4",
+    "Name": "Sea Green Medium",
+    "RGB": [
+      89,
+      199,
+      180
+    ],
+    "Symbol": "⌫",
+    "Symbol_letter": "ec",
+    "Symbol_hex_code": "0x232B",
+    "bobbin_color": "black",
+    "luminance": 0.6833
+  },
+  "961": {
+    "Hex": "#CF7373",
+    "Name": "Dusty Rose Dark",
+    "RGB": [
+      207,
+      115,
+      115
+    ],
+    "Symbol": "↴",
+    "Symbol_letter": "3u",
+    "Symbol_hex_code": "0x21B4",
+    "bobbin_color": "black",
+    "luminance": 0.52768
+  },
+  "962": {
+    "Hex": "#E68A8A",
+    "Name": "Dusty Rose Medium",
+    "RGB": [
+      230,
+      138,
+      138
+    ],
+    "Symbol": "⎒",
+    "Symbol_letter": "qb",
+    "Symbol_hex_code": "0x2392",
+    "bobbin_color": "black",
+    "luminance": 0.61788
+  },
+  "963": {
+    "Hex": "#FFD7D7",
+    "Name": "Dusty Rose Ultra Very Light",
+    "RGB": [
+      255,
+      215,
+      215
+    ],
+    "Symbol": "╞",
+    "Symbol_letter": "qq",
+    "Symbol_hex_code": "0x255E",
+    "bobbin_color": "black",
+    "luminance": 0.87649
+  },
+  "964": {
+    "Hex": "#A9E2D8",
+    "Name": "Sea Green Light",
+    "RGB": [
+      169,
+      226,
+      216
+    ],
+    "Symbol": "╇",
+    "Symbol_letter": "ty",
+    "Symbol_hex_code": "0x2547",
+    "bobbin_color": "black",
+    "luminance": 0.83592
+  },
+  "966": {
+    "Hex": "#B9D7C0",
+    "Name": "Jade Ultra Very Light",
+    "RGB": [
+      185,
+      215,
+      192
+    ],
+    "Symbol": "┰",
+    "Symbol_letter": "wy",
+    "Symbol_hex_code": "0x2530",
+    "bobbin_color": "black",
+    "luminance": 0.81161
+  },
+  "967": {
+    "Hex": "#FFDED5",
+    "Name": "Apricot Very Light",
+    "RGB": [
+      255,
+      222,
+      213
+    ],
+    "Symbol": "⇰",
+    "Symbol_letter": "8d",
+    "Symbol_hex_code": "0x21F0",
+    "bobbin_color": "black",
+    "luminance": 0.89555
+  },
+  "970": {
+    "Hex": "#F78B13",
+    "Name": "Pumpkin Light",
+    "RGB": [
+      247,
+      139,
+      19
+    ],
+    "Symbol": "╪",
+    "Symbol_letter": "ph",
+    "Symbol_hex_code": "0x256A",
+    "bobbin_color": "black",
+    "luminance": 0.60116
+  },
+  "971": {
+    "Hex": "#F67F00",
+    "Name": "Pumpkin",
+    "RGB": [
+      246,
+      127,
+      0
+    ],
+    "Symbol": "⇦",
+    "Symbol_letter": "qm",
+    "Symbol_hex_code": "0x21E6",
+    "bobbin_color": "black",
+    "luminance": 0.56129
+  },
+  "972": {
+    "Hex": "#FFB515",
+    "Name": "Canary Deep",
+    "RGB": [
+      255,
+      181,
+      21
+    ],
+    "Symbol": "┛",
+    "Symbol_letter": "4m",
+    "Symbol_hex_code": "0x251B",
+    "bobbin_color": "black",
+    "luminance": 0.7262
+  },
+  "973": {
+    "Hex": "#FFE300",
+    "Name": "Canary Bright",
+    "RGB": [
+      255,
+      227,
+      0
+    ],
+    "Symbol": "╹",
+    "Symbol_letter": "dc",
+    "Symbol_hex_code": "0x2579",
+    "bobbin_color": "black",
+    "luminance": 0.84927
+  },
+  "975": {
+    "Hex": "#914F12",
+    "Name": "Golden Brown Dark",
+    "RGB": [
+      145,
+      79,
+      18
+    ],
+    "Symbol": "▵",
+    "Symbol_letter": "2u",
+    "Symbol_hex_code": "0x25B5",
+    "bobbin_color": "white",
+    "luminance": 0.34756
+  },
+  "976": {
+    "Hex": "#C28142",
+    "Name": "Golden Brown Medium",
+    "RGB": [
+      194,
+      129,
+      66
+    ],
+    "Symbol": "↗",
+    "Symbol_letter": "ip",
+    "Symbol_hex_code": "0x2197",
+    "bobbin_color": "black",
+    "luminance": 0.54224
+  },
+  "977": {
+    "Hex": "#DC9C56",
+    "Name": "Golden Brown Light",
+    "RGB": [
+      220,
+      156,
+      86
+    ],
+    "Symbol": "╕",
+    "Symbol_letter": "8e",
+    "Symbol_hex_code": "0x2555",
+    "bobbin_color": "black",
+    "luminance": 0.6453
+  },
+  "986": {
+    "Hex": "#405230",
+    "Name": "Forest Green Very Dark",
+    "RGB": [
+      64,
+      82,
+      48
+    ],
+    "Symbol": "┥",
+    "Symbol_letter": "2a",
+    "Symbol_hex_code": "0x2525",
+    "bobbin_color": "white",
+    "luminance": 0.29693
+  },
+  "987": {
+    "Hex": "#587141",
+    "Name": "Forest Green Dark",
+    "RGB": [
+      88,
+      113,
+      65
+    ],
+    "Symbol": "◁",
+    "Symbol_letter": "hk",
+    "Symbol_hex_code": "0x25C1",
+    "bobbin_color": "white",
+    "luminance": 0.4087
+  },
+  "988": {
+    "Hex": "#738B5B",
+    "Name": "Forest Green Medium",
+    "RGB": [
+      115,
+      139,
+      91
+    ],
+    "Symbol": "⌖",
+    "Symbol_letter": "dz",
+    "Symbol_hex_code": "0x2316",
+    "bobbin_color": "black",
+    "luminance": 0.5115
+  },
+  "989": {
+    "Hex": "#8DA675",
+    "Name": "Forest Green",
+    "RGB": [
+      141,
+      166,
+      117
+    ],
+    "Symbol": "▢",
+    "Symbol_letter": "hn",
+    "Symbol_hex_code": "0x25A2",
+    "bobbin_color": "black",
+    "luminance": 0.61626
+  },
+  "991": {
+    "Hex": "#477B6E",
+    "Name": "Aquamarine Dark",
+    "RGB": [
+      71,
+      123,
+      110
+    ],
+    "Symbol": "┳",
+    "Symbol_letter": "kl",
+    "Symbol_hex_code": "0x2533",
+    "bobbin_color": "white",
+    "luminance": 0.43532
+  },
+  "992": {
+    "Hex": "#6FAE9F",
+    "Name": "Aquamarine Light",
+    "RGB": [
+      111,
+      174,
+      159
+    ],
+    "Symbol": "╏",
+    "Symbol_letter": "36",
+    "Symbol_hex_code": "0x254F",
+    "bobbin_color": "black",
+    "luminance": 0.62558
+  },
+  "993": {
+    "Hex": "#90C0B4",
+    "Name": "Aquamarine Very Light",
+    "RGB": [
+      144,
+      192,
+      180
+    ],
+    "Symbol": "▧",
+    "Symbol_letter": "tt",
+    "Symbol_hex_code": "0x25A7",
+    "bobbin_color": "black",
+    "luminance": 0.70952
+  },
+  "995": {
+    "Hex": "#2696B6",
+    "Name": "Electric Blue Dark",
+    "RGB": [
+      38,
+      150,
+      182
+    ],
+    "Symbol": "┑",
+    "Symbol_letter": "4v",
+    "Symbol_hex_code": "0x2511",
+    "bobbin_color": "black",
+    "luminance": 0.50392
+  },
+  "996": {
+    "Hex": "#30C2EC",
+    "Name": "Electric Blue Medium",
+    "RGB": [
+      48,
+      194,
+      236
+    ],
+    "Symbol": "⎀",
+    "Symbol_letter": "sk",
+    "Symbol_hex_code": "0x2380",
+    "bobbin_color": "black",
+    "luminance": 0.65095
+  },
+  "B5200": {
+    "Hex": "#FFFFFF",
+    "Name": "Snow White",
+    "RGB": [
+      255,
+      255,
+      255
+    ],
+    "Symbol": "┬",
+    "Symbol_letter": "8i",
+    "Symbol_hex_code": "0x252C",
+    "bobbin_color": "black",
+    "luminance": 1.0
+  },
+  "Ecru": {
+    "Hex": "#F0EADA",
+    "Name": "Ecru",
+    "RGB": [
+      240,
+      234,
+      218
+    ],
+    "Symbol": "↬",
+    "Symbol_letter": "7k",
+    "Symbol_hex_code": "0x21AC",
+    "bobbin_color": "black",
+    "luminance": 0.91812
+  },
+  "White": {
+    "Hex": "#FCFBF8",
+    "Name": "White",
+    "RGB": [
+      252,
+      251,
+      248
+    ],
+    "Symbol": "⇥",
+    "Symbol_letter": "yp",
+    "Symbol_hex_code": "0x21E5",
+    "bobbin_color": "black",
+    "luminance": 0.9843
+  }
+}

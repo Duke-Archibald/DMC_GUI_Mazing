@@ -11,7 +11,7 @@ from PyQt6.QtWidgets import QSplashScreen
 from colorama import Fore
 from qasync import QApplication, QEventLoop
 
-from MainWindow import CrossStitchMain
+from GUI_MainWindow import CrossStitchMain
 from Resources.DMC_palette import get_DMC_palette
 
 if __name__ == "__main__":
