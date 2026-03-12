@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>857</width>
+    <height>953</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QTabWidget" name="tw_type">
+    <property name="geometry">
+     <rect>
+      <x>5</x>
+      <y>215</y>
+      <width>671</width>
+      <height>631</height>
+     </rect>
+    </property>
+    <property name="currentIndex">
+     <number>0</number>
+    </property>
+    <widget class="QWidget" name="tab_basic">
+     <attribute name="title">
+      <string>basic maze</string>
+     </attribute>
+     <layout class="QGridLayout" name="gridLayout_7">
+      <item row="0" column="0">
+       <layout class="QVBoxLayout" name="verticalLayout_8">
+        <item>
+         <layout class="QVBoxLayout" name="verticalLayout">
+          <item>
+           <widget class="QTabWidget" name="tw_simple">
+            <property name="currentIndex">
+             <number>2</number>
+            </property>
+            <widget class="QWidget" name="tab_maze">
+             <attribute name="title">
+              <string>Maze</string>
+             </attribute>
+             <layout class="QGridLayout" name="gridLayout_4"/>
+            </widget>
+            <widget class="QWidget" name="tab_solution">
+             <attribute name="title">
+              <string>Solution</string>
+             </attribute>
+             <layout class="QGridLayout" name="gridLayout_5"/>
+            </widget>
+            <widget class="QWidget" name="tab_algo">
+             <attribute name="title">
+              <string>Algorithms</string>
+             </attribute>
+             <layout class="QGridLayout" name="gridLayout_6"/>
+            </widget>
+           </widget>
+          </item>
+         </layout>
+        </item>
+       </layout>
+      </item>
+     </layout>
+    </widget>
+    <widget class="QWidget" name="tab_heatmap">
+     <attribute name="title">
+      <string>heatmap</string>
+     </attribute>
+    </widget>
+   </widget>
+   <widget class="QPushButton" name="pb_generate_images">
+    <property name="geometry">
+     <rect>
+      <x>420</x>
+      <y>110</y>
+      <width>115</width>
+      <height>26</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>generate images</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="pb_generate_maze">
+    <property name="geometry">
+     <rect>
+      <x>280</x>
+      <y>110</y>
+      <width>133</width>
+      <height>26</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>generate new maze</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="pb_find_longest">
+    <property name="geometry">
+     <rect>
+      <x>420</x>
+      <y>140</y>
+      <width>116</width>
+      <height>26</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>find longest path</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="pb_load_maze">
+    <property name="geometry">
+     <rect>
+      <x>440</x>
+      <y>80</y>
+      <width>84</width>
+      <height>26</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>load maze</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="pb_save_maze">
+    <property name="geometry">
+     <rect>
+      <x>300</x>
+      <y>80</y>
+      <width>84</width>
+      <height>26</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>save maze</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="pb_remove_deadend">
+    <property name="geometry">
+     <rect>
+      <x>290</x>
+      <y>140</y>
+      <width>116</width>
+      <height>26</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>remove deadend</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_7">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>80</y>
+      <width>62</width>
+      <height>16</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>color map</string>
+    </property>
+   </widget>
+   <widget class="QCheckBox" name="cb_from_solution">
+    <property name="geometry">
+     <rect>
+      <x>154</x>
+      <y>102</y>
+      <width>78</width>
+      <height>20</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>from sol</string>
+    </property>
+    <property name="checked">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QCheckBox" name="cb_is_DMC">
+    <property name="geometry">
+     <rect>
+      <x>150</x>
+      <y>80</y>
+      <width>59</width>
+      <height>20</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>DMC</string>
+    </property>
+    <property name="checked">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QComboBox" name="cb_colors">
+    <property name="geometry">
+     <rect>
+      <x>9</x>
+      <y>101</y>
+      <width>82</width>
+      <height>22</height>
+     </rect>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>857</width>
+     <height>29</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

@@ -126,7 +126,9 @@ def testmatch(match):
     else:
         return f"{m1}\n{m2}"
 
-
+def testReset():
+    global test_val
+    test_val = 0
 def test(where="somewhere"):
     if debug:
         global test_val
